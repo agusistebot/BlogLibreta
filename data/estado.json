@@ -1,43 +1,43 @@
 {
-  "ultimaEjecucion": "2026-11-23T22:06:05.896Z",
-  "modelo": "gemini-3.5-flash-lite + Tavily",
+  "ultimaEjecucion": "2026-11-30T23:28:38.418Z",
+  "modelo": "gemini-3.6-flash + Tavily",
   "paisesActualizados": [
-    "KW",
-    "LS",
-    "LR",
-    "LY",
-    "MW",
-    "MR",
-    "FM",
-    "MD",
-    "MM",
-    "NR"
+    "ML",
+    "NE",
+    "NG",
+    "PK",
+    "PW",
+    "PS",
+    "PG",
+    "CF",
+    "CD",
+    "RW"
   ],
-  "errores": [
-    {
-      "pais": "ML",
-      "error": "Todos los modelos de Gemini fallaron. Último error: Gemini 503 (gemini-3.6-flash): This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-      "pasajero": true
-    }
-  ],
-  "post": "pacific-coast-highway-en-auto-de-san-francisco-a-los-angeles",
+  "errores": [],
+  "post": "costa-amalfitana-campania-en-auto",
   "cortado": false,
   "semana": {
-    "id": "2026-W48",
+    "id": "2026-W49",
     "paises": [
-      "KW",
-      "LS",
-      "LR",
-      "LY",
-      "MW",
-      "MR",
-      "FM",
-      "MD",
-      "MM",
-      "NR"
+      "ML",
+      "NE",
+      "NG",
+      "PK",
+      "PW",
+      "PS",
+      "PG",
+      "CF",
+      "CD",
+      "RW"
     ]
   },
   "ejecuciones": [
+    {
+      "fecha": "2026-11-30T23:28:38.418Z",
+      "paises": 10,
+      "errores": 0,
+      "post": "costa-amalfitana-campania-en-auto"
+    },
     {
       "fecha": "2026-11-23T22:06:05.896Z",
       "paises": 10,

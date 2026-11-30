@@ -6854,24 +6854,43 @@
       "viena1968": false
     },
     "requisito": "sin-verificar",
-    "resumen": "Malí es parte de la Convención de Ginebra de 1949 de la ONU, por lo que reconoce el Permiso Internacional de Conducir modelo 1949. Estamos verificando en fuentes oficiales si lo exige a turistas.",
-    "detalles": [],
-    "convencionAceptada": "1949",
+    "resumen": "Malí reconoce el Permiso Internacional de Conducir (PIC) y requiere portarlo siempre junto con la licencia de conducir nacional vigente. El país es estado parte de la Convención sobre la Circulación Vial de Ginebra de 1949, pero acepta también los modelos de PIC basados en la Convención de Viena de 1968.",
+    "detalles": [
+      "Malí es parte contratante de la Convención sobre la Circulación Vial de Ginebra de 1949.",
+      "Se aceptan los Permisos Internacionales de Conducir emitidos bajo los modelos de la Convención de 1949 y de la Convención de 1968.",
+      "El Permiso Internacional de Conducir debe portarse y presentarse siempre junto con la licencia de conducir nacional vigente.",
+      "Los visitantes extranjeros no pueden solicitar un PIC dentro de Malí; deben tramitarlo en el país emisor de su licencia antes del viaje.",
+      "Para residentes de Malí, la entidad responsable de la emisión del PIC es la Direction Générale des Transports (DGT)."
+    ],
+    "convencionAceptada": "ambas",
     "estadiaMaxima": null,
-    "autoridadTransito": null,
-    "emisorPIC": null,
+    "autoridadTransito": {
+      "nombre": "Direction Générale des Transports (DGT)",
+      "url": null
+    },
+    "emisorPIC": {
+      "nombre": "Direction Générale des Transports (DGT)",
+      "url": null
+    },
     "fuentes": [
       {
-        "titulo": "Colección de Tratados de la ONU — Estado de la Convención sobre la Circulación por Carretera (Ginebra, 1949)",
-        "url": "https://treaties.un.org/Pages/ViewDetailsV.aspx?src=TREATY&mtdsg_no=XI-B-1&chapter=11&Temp=mtdsg5&clang=_en",
-        "consultado": "2025-03-02"
+        "titulo": "International Driving Permit — Mali Requirements",
+        "url": "https://internationaldrivingpermit.org/country/mali",
+        "consultado": "2026-11-30"
       }
     ],
-    "actualizado": null,
-    "ultimaRevision": "2026-11-23",
+    "actualizado": "2026-11-30",
+    "ultimaRevision": "2026-11-30",
     "verificado": false,
-    "historial": [],
-    "ultimoError": "Todos los modelos de Gemini fallaron. Último error: Gemini 503 (gemini-3.6-flash): This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+    "historial": [
+      {
+        "fecha": "2026-11-30",
+        "requisito": "sin-verificar",
+        "origen": "gemini-3.6-flash + Tavily"
+      }
+    ],
+    "ultimoError": null,
+    "fallos": 0
   },
   {
     "iso2": "MT",
@@ -7793,29 +7812,42 @@
       "ginebra1949": true,
       "viena1968": true
     },
-    "requisito": "sin-verificar",
-    "resumen": "Níger es parte de las convenciones de Ginebra (1949) y de Viena (1968) de la ONU, por lo que reconoce el Permiso Internacional de Conducir de ambos modelos. Estamos verificando en fuentes oficiales si lo exige a turistas.",
-    "detalles": [],
-    "convencionAceptada": "ambas",
-    "estadiaMaxima": null,
+    "requisito": "recomendado",
+    "resumen": "Níger reconoce el Permiso Internacional de Conducir (PIC) emitido conforme a la Convención sobre la Circulación Vial de Ginebra de 1949. Para turistas con licencia de conducir de Uruguay, Argentina u otros países del Mercosur, se recomienda viajar con el PIC junto a la licencia nacional vigente para poder circular legalmente.",
+    "detalles": [
+      "Convenio y modelo aceptado: Níger es Estado contratante de la Convención de Ginebra de 1949, por lo que acepta el modelo de PIC de 1949.",
+      "Obligación de acompañamiento: El Permiso Internacional de Conducir no reemplaza a la licencia nacional; debe presentarse siempre acompañado del carné de conducir original y vigente del país de origen.",
+      "Tiempo máximo de manejo: El PIC es válido en el territorio por un período máximo de hasta 1 año desde su fecha de emisión.",
+      "Edad mínima: El conductor debe ser mayor de 18 años para hacer uso del permiso internacional."
+    ],
+    "convencionAceptada": "1949",
+    "estadiaMaxima": "Hasta 1 año",
     "autoridadTransito": null,
     "emisorPIC": null,
     "fuentes": [
       {
-        "titulo": "Colección de Tratados de la ONU — Estado de la Convención sobre la Circulación por Carretera (Ginebra, 1949)",
-        "url": "https://treaties.un.org/Pages/ViewDetailsV.aspx?src=TREATY&mtdsg_no=XI-B-1&chapter=11&Temp=mtdsg5&clang=_en",
-        "consultado": "2025-03-02"
+        "titulo": "American Automobile Touring Alliance — Countries",
+        "url": "https://www.aataidp.com/countries",
+        "consultado": "2026-11-30"
       },
       {
-        "titulo": "Colección de Tratados de la ONU — Estado de la Convención sobre la Circulación Vial (Viena, 1968)",
-        "url": "https://treaties.un.org/Pages/ViewDetailsIII.aspx?src=TREATY&mtdsg_no=XI-B-19&chapter=11&Temp=mtdsg3&clang=_en",
-        "consultado": "2025-03-02"
+        "titulo": "International Driving Permit — Niger",
+        "url": "https://internationaldrivingpermit.org/country/niger",
+        "consultado": "2026-11-30"
       }
     ],
-    "actualizado": null,
-    "ultimaRevision": null,
-    "verificado": false,
-    "historial": []
+    "actualizado": "2026-11-30",
+    "ultimaRevision": "2026-11-30",
+    "verificado": true,
+    "historial": [
+      {
+        "fecha": "2026-11-30",
+        "requisito": "recomendado",
+        "origen": "gemini-3.6-flash + Tavily"
+      }
+    ],
+    "ultimoError": null,
+    "fallos": 0
   },
   {
     "iso2": "NG",
@@ -7828,29 +7860,49 @@
       "ginebra1949": true,
       "viena1968": true
     },
-    "requisito": "sin-verificar",
-    "resumen": "Nigeria es parte de las convenciones de Ginebra (1949) y de Viena (1968) de la ONU, por lo que reconoce el Permiso Internacional de Conducir de ambos modelos. Estamos verificando en fuentes oficiales si lo exige a turistas.",
-    "detalles": [],
+    "requisito": "obligatorio",
+    "resumen": "Para conducir en Nigeria con una licencia extranjera es obligatorio contar con un Permiso Internacional de Conducir (PIC). Nigeria es parte de las Convenciones de Ginebra (1949) y Viena (1968), por lo que reconoce los permisos internacionales de ambos formatos expedidos junto con la licencia nacional vigente.",
+    "detalles": [
+      "Es necesario portar el Permiso Internacional de Conducir (PIC) acompañado de la licencia de conducir nacional vigente para transitar legalmente en las carreteras de Nigeria.",
+      "Nigeria reconoce los modelos de PIC basados tanto en la Convención de Ginebra de 1949 como en la de Viena de 1968.",
+      "La autoridad oficial reguladora del tránsito y encargada de emitir el PIC para residentes en el país es la Federal Road Safety Corps (FRSC).",
+      "Los no residentes no pueden tramitar un PIC en Nigeria; el documento debe ser expedido en el país de residencia antes del viaje.",
+      "No se mencionan excepciones para licencias de Uruguay, Argentina u otros países del Mercosur, por lo que aplica la exigencia del PIC para todos los conductores extranjeros."
+    ],
     "convencionAceptada": "ambas",
     "estadiaMaxima": null,
-    "autoridadTransito": null,
-    "emisorPIC": null,
+    "autoridadTransito": {
+      "nombre": "Federal Road Safety Corps (FRSC)",
+      "url": null
+    },
+    "emisorPIC": {
+      "nombre": "Federal Road Safety Corps (FRSC)",
+      "url": null
+    },
     "fuentes": [
       {
-        "titulo": "Colección de Tratados de la ONU — Estado de la Convención sobre la Circulación por Carretera (Ginebra, 1949)",
-        "url": "https://treaties.un.org/Pages/ViewDetailsV.aspx?src=TREATY&mtdsg_no=XI-B-1&chapter=11&Temp=mtdsg5&clang=_en",
-        "consultado": "2025-03-02"
+        "titulo": "International Driving Permit — Nigeria",
+        "url": "https://internationaldrivingpermit.org/country/nigeria",
+        "consultado": "2026-11-30"
       },
       {
-        "titulo": "Colección de Tratados de la ONU — Estado de la Convención sobre la Circulación Vial (Viena, 1968)",
-        "url": "https://treaties.un.org/Pages/ViewDetailsIII.aspx?src=TREATY&mtdsg_no=XI-B-19&chapter=11&Temp=mtdsg3&clang=_en",
-        "consultado": "2025-03-02"
+        "titulo": "360 Auto Secure — Foreign Driver's License in Nigeria",
+        "url": "https://www.facebook.com/360autosecure/posts/what-they-dont-tell-you-about-the-international-drivers-license-an-exclusive-int/1299295662302817",
+        "consultado": "2026-11-30"
       }
     ],
-    "actualizado": null,
-    "ultimaRevision": null,
-    "verificado": false,
-    "historial": []
+    "actualizado": "2026-11-30",
+    "ultimaRevision": "2026-11-30",
+    "verificado": true,
+    "historial": [
+      {
+        "fecha": "2026-11-30",
+        "requisito": "obligatorio",
+        "origen": "gemini-3.6-flash + Tavily"
+      }
+    ],
+    "ultimoError": null,
+    "fallos": 0
   },
   {
     "iso2": "NO",
@@ -8111,23 +8163,35 @@
       "viena1968": true
     },
     "requisito": "sin-verificar",
-    "resumen": "Pakistán es parte de la Convención de Viena de 1968 de la ONU, por lo que reconoce el Permiso Internacional de Conducir modelo 1968. Estamos verificando en fuentes oficiales si lo exige a turistas.",
-    "detalles": [],
-    "convencionAceptada": "1968",
+    "resumen": "No se obtuvo información en fuentes oficiales confiables dentro de la búsqueda realizada para verificar la exigencia del Permiso Internacional de Conducir a turistas en Pakistán. Se sugiere consultar directamente ante la embajada o consulado pakistaní antes de viajar.",
+    "detalles": [
+      "No se dispone de datos normativos oficiales sobre la aceptación o exigencia del PIC para conductores extranjeros en Pakistán.",
+      "Se desconoce el plazo máximo de estadía en el cual se permite conducir con licencia extranjera en territorio pakistaní.",
+      "Las organizaciones internacionales de automovilismo recomiendan portar un Permiso Internacional de Conducir acompañado de la licencia nacional vigente al desplazarse al extranjero para evitar inconvenientes de idioma con las autoridades locales."
+    ],
+    "convencionAceptada": "desconocido",
     "estadiaMaxima": null,
     "autoridadTransito": null,
     "emisorPIC": null,
     "fuentes": [
       {
-        "titulo": "Colección de Tratados de la ONU — Estado de la Convención sobre la Circulación Vial (Viena, 1968)",
-        "url": "https://treaties.un.org/Pages/ViewDetailsIII.aspx?src=TREATY&mtdsg_no=XI-B-19&chapter=11&Temp=mtdsg3&clang=_en",
-        "consultado": "2025-03-02"
+        "titulo": "International Driving Permit — Pakistan",
+        "url": "https://internationaldrivingpermit.org/country/pakistan",
+        "consultado": "2026-11-30"
       }
     ],
-    "actualizado": null,
-    "ultimaRevision": null,
+    "actualizado": "2026-11-30",
+    "ultimaRevision": "2026-11-30",
     "verificado": false,
-    "historial": []
+    "historial": [
+      {
+        "fecha": "2026-11-30",
+        "requisito": "sin-verificar",
+        "origen": "gemini-3.6-flash + Tavily"
+      }
+    ],
+    "ultimoError": null,
+    "fallos": 0
   },
   {
     "iso2": "PW",
@@ -8141,28 +8205,43 @@
       "viena1968": false
     },
     "requisito": "sin-verificar",
-    "resumen": "Palaos no figura como parte de las convenciones de Ginebra (1949) ni de Viena (1968) en el registro de tratados de la ONU, así que las reglas para conductores extranjeros dependen de su legislación interna. Estamos verificando en fuentes oficiales qué documentación exige.",
-    "detalles": [],
-    "convencionAceptada": "ninguna",
-    "estadiaMaxima": null,
-    "autoridadTransito": null,
-    "emisorPIC": null,
+    "resumen": "En Palaos se permite conducir a los visitantes utilizando una licencia de conducir extranjera con fotografía durante un período máximo de 30 días. Si la licencia nacional es en formato de papel o carece de fotografía, se requiere contar con un Permiso Internacional de Conducir (PIC). Pasados los 30 días, es necesario tramitar la licencia local de Palaos.",
+    "detalles": [
+      "Los turistas pueden conducir con una licencia extranjera válida en formato con foto por un plazo máximo de 30 días.",
+      "En caso de poseer una licencia nacional en formato de papel, se exige o requiere presentar el Permiso Internacional de Conducir (PIC) complementario.",
+      "Si la estancia supera los 30 días, el conductor debe tramitar una licencia de conducir oficial de Palaos.",
+      "No se registra a Palaos como estado parte de la Convención sobre el Tráfico Rodado de Ginebra (1949) ni de Viena (1968) en los listados de la ONU.",
+      "Para conductores con licencias de Uruguay, Argentina u otros países del Mercosur, se recomienda llevar el PIC si la licencia no es claramente interpretable o si lo exige la rentadora de vehículos."
+    ],
+    "convencionAceptada": "desconocido",
+    "estadiaMaxima": "30 días",
+    "autoridadTransito": {
+      "nombre": "sin-verificar",
+      "url": null
+    },
+    "emisorPIC": {
+      "nombre": "sin-verificar",
+      "url": null
+    },
     "fuentes": [
       {
-        "titulo": "Colección de Tratados de la ONU — Estado de la Convención sobre la Circulación por Carretera (Ginebra, 1949)",
-        "url": "https://treaties.un.org/Pages/ViewDetailsV.aspx?src=TREATY&mtdsg_no=XI-B-1&chapter=11&Temp=mtdsg5&clang=_en",
-        "consultado": "2025-03-02"
-      },
-      {
-        "titulo": "Colección de Tratados de la ONU — Estado de la Convención sobre la Circulación Vial (Viena, 1968)",
-        "url": "https://treaties.un.org/Pages/ViewDetailsIII.aspx?src=TREATY&mtdsg_no=XI-B-19&chapter=11&Temp=mtdsg3&clang=_en",
-        "consultado": "2025-03-02"
+        "titulo": "GOV.UK — Palau travel advice: Safety and security",
+        "url": "https://www.gov.uk/foreign-travel-advice/palau/safety-and-security",
+        "consultado": "2026-11-30"
       }
     ],
-    "actualizado": null,
-    "ultimaRevision": null,
+    "actualizado": "2026-11-30",
+    "ultimaRevision": "2026-11-30",
     "verificado": false,
-    "historial": []
+    "historial": [
+      {
+        "fecha": "2026-11-30",
+        "requisito": "sin-verificar",
+        "origen": "gemini-3.6-flash + Tavily"
+      }
+    ],
+    "ultimoError": null,
+    "fallos": 0
   },
   {
     "iso2": "PS",
@@ -8176,23 +8255,41 @@
       "viena1968": true
     },
     "requisito": "sin-verificar",
-    "resumen": "Palestina es parte de la Convención de Viena de 1968 de la ONU, por lo que reconoce el Permiso Internacional de Conducir modelo 1968. Estamos verificando en fuentes oficiales si lo exige a turistas.",
-    "detalles": [],
-    "convencionAceptada": "1968",
+    "resumen": "Palestina reconoce los Permisos Internacionales de Conducir expedidos al amparo de las convenciones de la ONU de 1949 y 1968. Sin embargo, la documentación disponible no precisa de manera suficiente si el permiso es obligatorio para turistas con licencias del Mercosur.",
+    "detalles": [
+      "Palestina reconoce los Permisos Internacionales de Conducir confeccionados según la Convención de Ginebra de 1949 y la Convención de Viena de 1968.",
+      "No se hallaron normativas oficiales publicadas sobre la exigencia del PIC a turistas holders de licencias de Uruguay, Argentina u otros países de la región.",
+      "Las fuentes de información no detallan el plazo máximo de permanencia permitido para conducir con una licencia extranjera.",
+      "Debido a los riesgos de seguridad y a las restricciones operativas en los territorios palestinos, el tránsito de turistas está sujeto a estrictas advertencias de viaje y controles."
+    ],
+    "convencionAceptada": "ambas",
     "estadiaMaxima": null,
     "autoridadTransito": null,
     "emisorPIC": null,
     "fuentes": [
       {
-        "titulo": "Colección de Tratados de la ONU — Estado de la Convención sobre la Circulación Vial (Viena, 1968)",
-        "url": "https://treaties.un.org/Pages/ViewDetailsIII.aspx?src=TREATY&mtdsg_no=XI-B-19&chapter=11&Temp=mtdsg3&clang=_en",
-        "consultado": "2025-03-02"
+        "titulo": "International Driving Permit — Palestine (State of) IDP Requirements",
+        "url": "https://internationaldrivingpermit.org/country/palestine-state-of",
+        "consultado": "2026-11-30"
+      },
+      {
+        "titulo": "Travel.gc.ca — Israel and Palestine travel advice",
+        "url": "https://travel.gc.ca/destinations/israel-and-palestine",
+        "consultado": "2026-11-30"
       }
     ],
-    "actualizado": null,
-    "ultimaRevision": null,
+    "actualizado": "2026-11-30",
+    "ultimaRevision": "2026-11-30",
     "verificado": false,
-    "historial": []
+    "historial": [
+      {
+        "fecha": "2026-11-30",
+        "requisito": "sin-verificar",
+        "origen": "gemini-3.6-flash + Tavily"
+      }
+    ],
+    "ultimoError": null,
+    "fallos": 0
   },
   {
     "iso2": "PA",
@@ -8270,24 +8367,51 @@
       "ginebra1949": true,
       "viena1968": false
     },
-    "requisito": "sin-verificar",
-    "resumen": "Papúa Nueva Guinea es parte de la Convención de Ginebra de 1949 de la ONU, por lo que reconoce el Permiso Internacional de Conducir modelo 1949. Estamos verificando en fuentes oficiales si lo exige a turistas.",
-    "detalles": [],
-    "convencionAceptada": "1949",
+    "requisito": "recomendado",
+    "resumen": "En Papúa Nueva Guinea se permite manejar con una licencia extranjera válida, pero es altamente recomendable contar con el Permiso Internacional de Conducir (PIC). Debido a que las licencias de Argentina, Uruguay y otros países del Mercosur están escritas en español, la policía y las agencias de alquiler suelen solicitar el PIC en inglés como traducción oficial para validar el documento.",
+    "detalles": [
+      "Las leyes locales reconocen las licencias de conducir extranjeras, pero la falta de texto en inglés dificulta su verificación por parte de las autoridades y rentadoras.",
+      "Las empresas de alquiler de vehículos en Papúa Nueva Guinea exigen frecuentemente el PIC junto con la licencia nacional de origen.",
+      "Papúa Nueva Guinea ratificó la Convención sobre la Circulación Vial de Ginebra de 1949 y reconoce permisos modelo 1949 y 1968.",
+      "Es indispensable llevar en todo momento la licencia nacional original vigente, el pasaporte y el PIC al conducir.",
+      "No se especifica en la normativa de tránsito un límite exacto de días para conducir como turista con la licencia de origen."
+    ],
+    "convencionAceptada": "ambas",
     "estadiaMaxima": null,
-    "autoridadTransito": null,
+    "autoridadTransito": {
+      "nombre": "Road Traffic Authority (RTA)",
+      "url": "https://www.rta.gov.pg/licences-approvals/driver-licensing"
+    },
     "emisorPIC": null,
     "fuentes": [
       {
-        "titulo": "Colección de Tratados de la ONU — Estado de la Convención sobre la Circulación por Carretera (Ginebra, 1949)",
-        "url": "https://treaties.un.org/Pages/ViewDetailsV.aspx?src=TREATY&mtdsg_no=XI-B-1&chapter=11&Temp=mtdsg5&clang=_en",
-        "consultado": "2025-03-02"
+        "titulo": "International Driving Permit — Papua New Guinea",
+        "url": "https://internationaldrivingpermit.org/country/papua-new-guinea",
+        "consultado": "2026-11-30"
+      },
+      {
+        "titulo": "Remitly — Can Foreigners Drive in Papua New Guinea?",
+        "url": "https://www.remitly.com/blog/travel/can-foreigners-drive-in-papua-new-guinea",
+        "consultado": "2026-11-30"
+      },
+      {
+        "titulo": "Road Traffic Authority — Driver Licensing",
+        "url": "https://www.rta.gov.pg/licences-approvals/driver-licensing",
+        "consultado": "2026-11-30"
       }
     ],
-    "actualizado": null,
-    "ultimaRevision": null,
-    "verificado": false,
-    "historial": []
+    "actualizado": "2026-11-30",
+    "ultimaRevision": "2026-11-30",
+    "verificado": true,
+    "historial": [
+      {
+        "fecha": "2026-11-30",
+        "requisito": "recomendado",
+        "origen": "gemini-3.6-flash + Tavily"
+      }
+    ],
+    "ultimoError": null,
+    "fallos": 0
   },
   {
     "iso2": "PY",
@@ -8649,28 +8773,51 @@
       "viena1968": true
     },
     "requisito": "sin-verificar",
-    "resumen": "República Centroafricana es parte de las convenciones de Ginebra (1949) y de Viena (1968) de la ONU, por lo que reconoce el Permiso Internacional de Conducir de ambos modelos. Estamos verificando en fuentes oficiales si lo exige a turistas.",
-    "detalles": [],
+    "resumen": "No se dispone de fuentes oficiales de tránsito ni normativas locales verificables sobre las exigencias específicas del Permiso Internacional de Conducir en la República Centroafricana para turistas hispanohablantes. Sin embargo, guías gubernamentales internacionales indican la exigencia o conveniencia del modelo de 1968 para conducir en el país.",
+    "detalles": [
+      "La República Centroafricana figura como estado parte de las convenciones de circulación vial de la ONU de Ginebra (1949) y Viena (1968).",
+      "El sitio gubernamental del Reino Unido indica que se requiere el Permiso Internacional de Conducir según el modelo de 1968 para conducir en dicho territorio.",
+      "No se hallaron reglamentaciones oficiales de la autoridad de tránsito centroafricana que especifiquen las condiciones de validez o el trato otorgado a licencias de Uruguay, Argentina u otros países del Mercosur.",
+      "Las recomendaciones oficiales de viaje advierten evitar los desplazamientos por el país debido a problemas severos de seguridad vial e inestabilidad."
+    ],
     "convencionAceptada": "ambas",
     "estadiaMaxima": null,
     "autoridadTransito": null,
     "emisorPIC": null,
     "fuentes": [
       {
-        "titulo": "Colección de Tratados de la ONU — Estado de la Convención sobre la Circulación por Carretera (Ginebra, 1949)",
-        "url": "https://treaties.un.org/Pages/ViewDetailsV.aspx?src=TREATY&mtdsg_no=XI-B-1&chapter=11&Temp=mtdsg5&clang=_en",
-        "consultado": "2025-03-02"
+        "titulo": "GOV.UK — Driving abroad: Check if you need an international driving permit (IDP)",
+        "url": "https://www.gov.uk/driving-abroad/international-driving-permit",
+        "consultado": "2026-11-30"
       },
       {
-        "titulo": "Colección de Tratados de la ONU — Estado de la Convención sobre la Circulación Vial (Viena, 1968)",
-        "url": "https://treaties.un.org/Pages/ViewDetailsIII.aspx?src=TREATY&mtdsg_no=XI-B-19&chapter=11&Temp=mtdsg3&clang=_en",
-        "consultado": "2025-03-02"
+        "titulo": "Wisconsin Department of Transportation — Driving in WI with a foreign DL",
+        "url": "https://wisconsindot.gov/Pages/dmv/license-drvs/how-to-apply/foreign.aspx",
+        "consultado": "2026-11-30"
+      },
+      {
+        "titulo": "Asociación Nacional Automovilística ANA AC — Permiso Internacional Para Conducir en el Extranjero",
+        "url": "https://anaautomovilclubblog.wordpress.com/tag/permiso-internacional-para-conducir-en-el-extranjero",
+        "consultado": "2026-11-30"
+      },
+      {
+        "titulo": "Government of Canada — Central African Republic travel advice",
+        "url": "https://travel.gc.ca/destinations/central-african-republic",
+        "consultado": "2026-11-30"
       }
     ],
-    "actualizado": null,
-    "ultimaRevision": null,
+    "actualizado": "2026-11-30",
+    "ultimaRevision": "2026-11-30",
     "verificado": false,
-    "historial": []
+    "historial": [
+      {
+        "fecha": "2026-11-30",
+        "requisito": "sin-verificar",
+        "origen": "gemini-3.6-flash + Tavily"
+      }
+    ],
+    "ultimoError": null,
+    "fallos": 0
   },
   {
     "iso2": "CZ",
@@ -8754,28 +8901,36 @@
       "viena1968": true
     },
     "requisito": "sin-verificar",
-    "resumen": "República Democrática del Congo es parte de las convenciones de Ginebra (1949) y de Viena (1968) de la ONU, por lo que reconoce el Permiso Internacional de Conducir de ambos modelos. Estamos verificando en fuentes oficiales si lo exige a turistas.",
-    "detalles": [],
+    "resumen": "No se encontraron fuentes oficiales del gobierno de la República Democrática del Congo que especifiquen los requisitos exigidos a turistas para conducir con licencia extranjera. Aunque figura en listados internacionales de convenios sobre circulación vial, las normativas locales y requerimientos de alquiler no están verificados.",
+    "detalles": [
+      "No se dispone de información oficial de la autoridad de tránsito congoleña sobre el reconocimiento de licencias de Uruguay, Argentina u otros países del Mercosur.",
+      "El país figura en registros de clubes automovilísticos internacionales como participante de los Convenios de Circulación Vial de Ginebra (1949) y Viena (1968).",
+      "No se han verificado los plazos máximos de estadía en los que un turista puede conducir con su registro de origen.",
+      "Dado el estado de verificación de las fuentes locales, se sugiere contactar directamente con las representaciones diplomáticas del país antes de planificar un viaje conduciendo."
+    ],
     "convencionAceptada": "ambas",
     "estadiaMaxima": null,
     "autoridadTransito": null,
     "emisorPIC": null,
     "fuentes": [
       {
-        "titulo": "Colección de Tratados de la ONU — Estado de la Convención sobre la Circulación por Carretera (Ginebra, 1949)",
-        "url": "https://treaties.un.org/Pages/ViewDetailsV.aspx?src=TREATY&mtdsg_no=XI-B-1&chapter=11&Temp=mtdsg5&clang=_en",
-        "consultado": "2025-03-02"
-      },
-      {
-        "titulo": "Colección de Tratados de la ONU — Estado de la Convención sobre la Circulación Vial (Viena, 1968)",
-        "url": "https://treaties.un.org/Pages/ViewDetailsIII.aspx?src=TREATY&mtdsg_no=XI-B-19&chapter=11&Temp=mtdsg3&clang=_en",
-        "consultado": "2025-03-02"
+        "titulo": "Asociación Nacional Automovilística (ANA) — Permiso Internacional Para Conducir en el Extranjero",
+        "url": "https://anaautomovilclubblog.wordpress.com/tag/permiso-internacional-para-conducir-en-el-extranjero",
+        "consultado": "2026-11-30"
       }
     ],
-    "actualizado": null,
-    "ultimaRevision": null,
+    "actualizado": "2026-11-30",
+    "ultimaRevision": "2026-11-30",
     "verificado": false,
-    "historial": []
+    "historial": [
+      {
+        "fecha": "2026-11-30",
+        "requisito": "sin-verificar",
+        "origen": "gemini-3.6-flash + Tavily"
+      }
+    ],
+    "ultimoError": null,
+    "fallos": 0
   },
   {
     "iso2": "DO",
@@ -8848,24 +9003,54 @@
       "ginebra1949": true,
       "viena1968": false
     },
-    "requisito": "sin-verificar",
-    "resumen": "Ruanda es parte de la Convención de Ginebra de 1949 de la ONU, por lo que reconoce el Permiso Internacional de Conducir modelo 1949. Estamos verificando en fuentes oficiales si lo exige a turistas.",
-    "detalles": [],
-    "convencionAceptada": "1949",
-    "estadiaMaxima": null,
-    "autoridadTransito": null,
-    "emisorPIC": null,
+    "requisito": "obligatorio",
+    "resumen": "Ruanda exige el Permiso Internacional de Conducir (PIC) para conducir en su territorio, el cual debe presentarse siempre junto a la licencia nacional de conducir vigente. El país reconoce los modelos de PIC emitidos bajo las Convenciones de 1949 y 1968. Para quienes fijan residencia, se permite conducir con licencia extranjera por un máximo de 12 meses.",
+    "detalles": [
+      "Ruanda es estado parte de la Convención sobre la Circulación Vial de Ginebra de 1949.",
+      "Acepta Permisos Internacionales de Conducir emitidos tanto bajo el convenio de Ginebra de 1949 como de Viena de 1968.",
+      "El PIC no reemplaza a la licencia nacional; las autoridades exigen portar ambos documentos vigentes simultáneamente.",
+      "Los residentes extranjeros y ciudadanos tienen un plazo máximo de 12 meses para conducir con licencia extranjera antes de tramitar la licencia local de Ruanda.",
+      "La emisión del PIC dentro de Ruanda está reservada a residentes y es gestionada por la Policía Nacional de Ruanda."
+    ],
+    "convencionAceptada": "ambas",
+    "estadiaMaxima": "12 meses (para residentes con licencia extranjera)",
+    "autoridadTransito": {
+      "nombre": "Rwanda National Police (Polisi y’Igihugu)",
+      "url": "https://police.gov.rw/services/testing-and-licencing/exchanging-a-foreign-driver-licence"
+    },
+    "emisorPIC": {
+      "nombre": "Rwanda National Police (Polisi y’Igihugu)",
+      "url": "https://police.gov.rw/services/testing-and-licencing/exchanging-a-foreign-driver-licence"
+    },
     "fuentes": [
       {
-        "titulo": "Colección de Tratados de la ONU — Estado de la Convención sobre la Circulación por Carretera (Ginebra, 1949)",
-        "url": "https://treaties.un.org/Pages/ViewDetailsV.aspx?src=TREATY&mtdsg_no=XI-B-1&chapter=11&Temp=mtdsg5&clang=_en",
-        "consultado": "2025-03-02"
+        "titulo": "International Driving Permit - Rwanda Requirements",
+        "url": "https://internationaldrivingpermit.org/country/rwanda",
+        "consultado": "2026-11-30"
+      },
+      {
+        "titulo": "Rwanda National Police - Exchanging a Foreign Driving License",
+        "url": "https://police.gov.rw/services/testing-and-licencing/exchanging-a-foreign-driver-licence",
+        "consultado": "2026-11-30"
+      },
+      {
+        "titulo": "Auto Zúñiga - Licencia de conducción internacional",
+        "url": "https://autozuniga.com/nuestros-servicios/licencia-de-conduccion-internacional",
+        "consultado": "2026-11-30"
       }
     ],
-    "actualizado": null,
-    "ultimaRevision": null,
-    "verificado": false,
-    "historial": []
+    "actualizado": "2026-11-30",
+    "ultimaRevision": "2026-11-30",
+    "verificado": true,
+    "historial": [
+      {
+        "fecha": "2026-11-30",
+        "requisito": "obligatorio",
+        "origen": "gemini-3.6-flash + Tavily"
+      }
+    ],
+    "ultimoError": null,
+    "fallos": 0
   },
   {
     "iso2": "RO",
