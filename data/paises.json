@@ -9190,29 +9190,57 @@
       "ginebra1949": false,
       "viena1968": false
     },
-    "requisito": "sin-verificar",
-    "resumen": "Samoa no figura como parte de las convenciones de Ginebra (1949) ni de Viena (1968) en el registro de tratados de la ONU, así que las reglas para conductores extranjeros dependen de su legislación interna. Estamos verificando en fuentes oficiales qué documentación exige.",
-    "detalles": [],
-    "convencionAceptada": "ninguna",
-    "estadiaMaxima": null,
-    "autoridadTransito": null,
+    "requisito": "no-requerido",
+    "resumen": "El Permiso Internacional de Conducir (PIC) no es obligatorio para circular como turista en Samoa. No obstante, no es posible conducir de forma directa solo con la libreta extranjera: se debe obtener una Licencia Temporal de Conducir (TDL) presentando la licencia nacional de origen, o bien llevar un PIC y hacerlo endosar presencialmente ante la Autoridad de Transporte Terrestre.",
+    "detalles": [
+      "No se puede circular únicamente con la licencia nacional de origen (incluyendo licencias de Uruguay, Argentina u otros países): es obligatorio tramitar la Licencia Temporal de Conducir de Samoa (TDL) o contar con un PIC validado.",
+      "La Licencia Temporal de Conducir se puede solicitar presentando la licencia extranjera definitiva y vigente en las oficinas de la Land Transport Authority (LTA), en sucursales de Samoa Post o a través de la mayoría de las empresas autorizadas de alquiler de vehículos.",
+      "El costo de la licencia temporal local es de 21 WST para una vigencia de un mes o 42 WST para dos meses.",
+      "Si el turista opta por llevar un Permiso Internacional de Conducir (PIC), queda exento de tramitar la TDL, pero no puede usarlo inmediatamente: debe acudir a una oficina de la LTA para que lo endosen antes de conducir.",
+      "Un PIC debidamente endosado permite conducir en Samoa por un período máximo de 90 días en un período de un año.",
+      "No se admiten licencias de origen provisionales, en período de prueba ni con restricciones de aprendizaje."
+    ],
+    "convencionAceptada": "desconocido",
+    "estadiaMaxima": "90 días con PIC endosado o hasta 2 meses con licencia temporal",
+    "autoridadTransito": {
+      "nombre": "Land Transport Authority (LTA)",
+      "url": null
+    },
     "emisorPIC": null,
     "fuentes": [
       {
-        "titulo": "Colección de Tratados de la ONU — Estado de la Convención sobre la Circulación por Carretera (Ginebra, 1949)",
-        "url": "https://treaties.un.org/Pages/ViewDetailsV.aspx?src=TREATY&mtdsg_no=XI-B-1&chapter=11&Temp=mtdsg5&clang=_en",
-        "consultado": "2025-03-02"
+        "titulo": "Samoa Pocket Guide — Can You Drive in Samoa With an Overseas License?",
+        "url": "https://samoapocketguide.com/can-you-drive-in-samoa-with-an-overseas-license",
+        "consultado": "2026-12-07"
       },
       {
-        "titulo": "Colección de Tratados de la ONU — Estado de la Convención sobre la Circulación Vial (Viena, 1968)",
-        "url": "https://treaties.un.org/Pages/ViewDetailsIII.aspx?src=TREATY&mtdsg_no=XI-B-19&chapter=11&Temp=mtdsg3&clang=_en",
-        "consultado": "2025-03-02"
+        "titulo": "Samoa Pocket Guide — How to Get a Samoa Temporary Driver's License",
+        "url": "https://samoapocketguide.com/how-to-get-a-samoa-temporary-drivers-license",
+        "consultado": "2026-12-07"
+      },
+      {
+        "titulo": "travelrequirements.info — Samoa Visa & Entry Requirements 2026 | Fees",
+        "url": "https://travelrequirements.info/en/destination/samoa",
+        "consultado": "2026-12-07"
+      },
+      {
+        "titulo": "American Automobile Touring Alliance — Countries",
+        "url": "https://www.aataidp.com/countries",
+        "consultado": "2026-12-07"
       }
     ],
-    "actualizado": null,
-    "ultimaRevision": null,
-    "verificado": false,
-    "historial": []
+    "actualizado": "2026-12-07",
+    "ultimaRevision": "2026-12-07",
+    "verificado": true,
+    "historial": [
+      {
+        "fecha": "2026-12-07",
+        "requisito": "no-requerido",
+        "origen": "gemini-3.8-flash + Tavily"
+      }
+    ],
+    "ultimoError": null,
+    "fallos": 0
   },
   {
     "iso2": "KN",
@@ -9455,29 +9483,48 @@
       "ginebra1949": false,
       "viena1968": false
     },
-    "requisito": "sin-verificar",
-    "resumen": "Santo Tomé y Príncipe no figura como parte de las convenciones de Ginebra (1949) ni de Viena (1968) en el registro de tratados de la ONU, así que las reglas para conductores extranjeros dependen de su legislación interna. Estamos verificando en fuentes oficiales qué documentación exige.",
-    "detalles": [],
-    "convencionAceptada": "ninguna",
+    "requisito": "obligatorio",
+    "resumen": "Para conducir en Santo Tomé y Príncipe como extranjero se exige portar el Permiso Internacional de Conducir junto con la licencia de conducir nacional de origen. Las autoridades gubernamentales británicas indican expresamente que ambos documentos deben llevarse en el vehículo en todo momento.",
+    "detalles": [
+      "Es obligatorio llevar tanto la licencia nacional de conducir como el Permiso Internacional de Conducir (PIC) dentro del vehículo.",
+      "El país figura en los listados internacionales de reconocimiento para permisos basados en la Convención de Ginebra de 1949.",
+      "No es parte formal de los convenios viales de la ONU de 1949 ni de 1968, pero acepta de hecho el modelo internacional de 1949.",
+      "Los conductores con licencias de Uruguay, Argentina y demás países hispanohablantes deben tramitar el PIC antes de viajar.",
+      "Las fuentes disponibles no especifican el plazo límite exacto de permanencia para conducir como turista con licencia extranjera."
+    ],
+    "convencionAceptada": "1949",
     "estadiaMaxima": null,
     "autoridadTransito": null,
     "emisorPIC": null,
     "fuentes": [
       {
-        "titulo": "Colección de Tratados de la ONU — Estado de la Convención sobre la Circulación por Carretera (Ginebra, 1949)",
-        "url": "https://treaties.un.org/Pages/ViewDetailsV.aspx?src=TREATY&mtdsg_no=XI-B-1&chapter=11&Temp=mtdsg5&clang=_en",
-        "consultado": "2025-03-02"
+        "titulo": "GOV.UK — Safety and security - Sao Tome & Príncipe travel advice",
+        "url": "https://www.gov.uk/foreign-travel-advice/sao-tome-and-principe/safety-and-security",
+        "consultado": "2026-12-07"
       },
       {
-        "titulo": "Colección de Tratados de la ONU — Estado de la Convención sobre la Circulación Vial (Viena, 1968)",
-        "url": "https://treaties.un.org/Pages/ViewDetailsIII.aspx?src=TREATY&mtdsg_no=XI-B-19&chapter=11&Temp=mtdsg3&clang=_en",
-        "consultado": "2025-03-02"
+        "titulo": "American Automobile Association — IDP / Inter-American Driving Permit Country List",
+        "url": "https://www.aaa.com/vacation/IDP-Country-List.pdf",
+        "consultado": "2026-12-07"
+      },
+      {
+        "titulo": "American Automobile Touring Alliance — Countries",
+        "url": "https://www.aataidp.com/countries",
+        "consultado": "2026-12-07"
       }
     ],
-    "actualizado": null,
-    "ultimaRevision": null,
-    "verificado": false,
-    "historial": []
+    "actualizado": "2026-12-07",
+    "ultimaRevision": "2026-12-07",
+    "verificado": true,
+    "historial": [
+      {
+        "fecha": "2026-12-07",
+        "requisito": "obligatorio",
+        "origen": "gemini-3.8-flash + Tavily"
+      }
+    ],
+    "ultimoError": null,
+    "fallos": 0
   },
   {
     "iso2": "SN",
@@ -9678,24 +9725,54 @@
       "ginebra1949": true,
       "viena1968": false
     },
-    "requisito": "sin-verificar",
-    "resumen": "Sierra Leona es parte de la Convención de Ginebra de 1949 de la ONU, por lo que reconoce el Permiso Internacional de Conducir modelo 1949. Estamos verificando en fuentes oficiales si lo exige a turistas.",
-    "detalles": [],
+    "requisito": "obligatorio",
+    "resumen": "Sierra Leona exige el Permiso Internacional de Conducir a los turistas para manejar en su territorio. El país reconoce únicamente el modelo de PIC establecido por la Convención de Ginebra de 1949, el cual debe presentarse siempre en conjunto con la licencia de conducir nacional vigente.",
+    "detalles": [
+      "Sierra Leona es parte de la Convención sobre la Circulación Vial de Ginebra de 1949.",
+      "El país reconoce únicamente los Permisos Internacionales de Conducir emitidos bajo el convenio de Ginebra de 1949.",
+      "Es requisito obligatorio portar el PIC junto con la licencia nacional de conducir vigente del país de origen (por ejemplo, Uruguay o Argentina).",
+      "Los turistas no residentes no pueden tramitar el PIC en Sierra Leona; deben obtenerlo en el país que emitió su licencia antes de viajar.",
+      "La autoridad oficial de tránsito en el país es la Sierra Leone Road Safety Authority (SLRSA)."
+    ],
     "convencionAceptada": "1949",
     "estadiaMaxima": null,
-    "autoridadTransito": null,
-    "emisorPIC": null,
+    "autoridadTransito": {
+      "nombre": "Sierra Leone Road Safety Authority (SLRSA)",
+      "url": null
+    },
+    "emisorPIC": {
+      "nombre": "Sierra Leone Road Safety Authority (SLRSA)",
+      "url": null
+    },
     "fuentes": [
       {
-        "titulo": "Colección de Tratados de la ONU — Estado de la Convención sobre la Circulación por Carretera (Ginebra, 1949)",
-        "url": "https://treaties.un.org/Pages/ViewDetailsV.aspx?src=TREATY&mtdsg_no=XI-B-1&chapter=11&Temp=mtdsg5&clang=_en",
-        "consultado": "2025-03-02"
+        "titulo": "International Driving Permit — Sierra Leone",
+        "url": "https://internationaldrivingpermit.org/country/sierra-leone",
+        "consultado": "2026-12-08"
+      },
+      {
+        "titulo": "Auto Zúñiga — Licencia de conducción internacional",
+        "url": "https://autozuniga.com/nuestros-servicios/licencia-de-conduccion-internacional",
+        "consultado": "2026-12-08"
+      },
+      {
+        "titulo": "Automobile Association of Bangladesh — FAQ International Driving Permit",
+        "url": "https://aabangladesh.com/wp-content/uploads/2025/03/FAQ-International-Driving-Permit-IDP.pdf",
+        "consultado": "2026-12-08"
       }
     ],
-    "actualizado": null,
-    "ultimaRevision": null,
-    "verificado": false,
-    "historial": []
+    "actualizado": "2026-12-07",
+    "ultimaRevision": "2026-12-07",
+    "verificado": true,
+    "historial": [
+      {
+        "fecha": "2026-12-07",
+        "requisito": "obligatorio",
+        "origen": "gemini-3.6-flash + Tavily"
+      }
+    ],
+    "ultimoError": null,
+    "fallos": 0
   },
   {
     "iso2": "SG",
@@ -9780,23 +9857,42 @@
       "viena1968": false
     },
     "requisito": "sin-verificar",
-    "resumen": "Siria es parte de la Convención de Ginebra de 1949 de la ONU, por lo que reconoce el Permiso Internacional de Conducir modelo 1949. Estamos verificando en fuentes oficiales si lo exige a turistas.",
-    "detalles": [],
+    "resumen": "Siria figura en listas internacionales de organizaciones automovilísticas como un país que reconoce el Permiso Internacional de Conducir en el marco de los convenios de la ONU. Sin embargo, no se encontraron fuentes oficiales vigentes o reglamentaciones detalladas sobre las exigencias puntuales para conductores turistas.",
+    "detalles": [
+      "La República Árabe Siria se encuentra incluida en los listados internacionales de países donde se reconoce el Permiso Internacional de Conducir (PIC).",
+      "Aparece vinculada a los convenios internacionales sobre circulación vial de las Naciones Unidas (Ginebra 1949).",
+      "No se dispone de datos oficiales sobre el tiempo máximo que un turista tiene permitido conducir con licencia extranjera.",
+      "Para ciudadanos con licencia de países del Mercosur (como Argentina o Uruguay), se recomienda tramitar el PIC en el país de emisión de la licencia antes del viaje y verificar los requisitos con el consulado o embajada correspondiente.",
+      "No fue posible identificar en los resultados de búsqueda la autoridad nacional de tránsito siria ni el organismo autorizado local para expedir el PIC."
+    ],
     "convencionAceptada": "1949",
     "estadiaMaxima": null,
     "autoridadTransito": null,
     "emisorPIC": null,
     "fuentes": [
       {
-        "titulo": "Colección de Tratados de la ONU — Estado de la Convención sobre la Circulación por Carretera (Ginebra, 1949)",
-        "url": "https://treaties.un.org/Pages/ViewDetailsV.aspx?src=TREATY&mtdsg_no=XI-B-1&chapter=11&Temp=mtdsg5&clang=_en",
-        "consultado": "2025-03-02"
+        "titulo": "ANA Automóvil Club — Permiso Internacional Para Conducir en el Extranjero",
+        "url": "https://anaautomovilclubblog.wordpress.com/tag/permiso-internacional-para-conducir-en-el-extranjero",
+        "consultado": "2026-12-08"
+      },
+      {
+        "titulo": "American Automobile Touring Alliance — Countries",
+        "url": "https://www.aataidp.com/countries",
+        "consultado": "2026-12-08"
       }
     ],
-    "actualizado": null,
-    "ultimaRevision": null,
+    "actualizado": "2026-12-08",
+    "ultimaRevision": "2026-12-08",
     "verificado": false,
-    "historial": []
+    "historial": [
+      {
+        "fecha": "2026-12-08",
+        "requisito": "sin-verificar",
+        "origen": "gemini-3.6-flash + Tavily"
+      }
+    ],
+    "ultimoError": null,
+    "fallos": 0
   },
   {
     "iso2": "SO",
@@ -9809,29 +9905,48 @@
       "ginebra1949": false,
       "viena1968": false
     },
-    "requisito": "sin-verificar",
-    "resumen": "Somalia no figura como parte de las convenciones de Ginebra (1949) ni de Viena (1968) en el registro de tratados de la ONU, así que las reglas para conductores extranjeros dependen de su legislación interna. Estamos verificando en fuentes oficiales qué documentación exige.",
-    "detalles": [],
+    "requisito": "obligatorio",
+    "resumen": "Para conducir en Somalia se requiere un Permiso Internacional de Conducir (PIC) expedido bajo la Convención de 1926. El país no forma parte de las Convenciones de Ginebra de 1949 ni de Viena de 1968. Es obligatorio portar la licencia de conducir nacional vigente junto con el documento internacional traducido.",
+    "detalles": [
+      "Modelo aceptado: Somalia requiere un Permiso Internacional de Conducir bajo la Convención de París de 1926, en lugar de los modelos de 1949 o 1968.",
+      "Convenios internacionales: Somalia no está adherida a los Convenios sobre el Tráfico Vial de Ginebra (1949) ni de Viena (1968).",
+      "Edad mínima: La edad mínima legal para conducir cualquier vehículo a motor en Somalia es de 18 años.",
+      "Tolerancia de alcohol: Rige una política de tolerancia cero al alcohol (0.0% BAC); conducir con cualquier nivel de alcohol detectable acarrea sanciones severas.",
+      "Sentido de circulación y límites: Se conduce por el lado derecho de la calzada. Los límites generales de velocidad son 50 km/h en zonas urbanas, 80 km/h en rutas rurales y 100 km/h en autopistas."
+    ],
     "convencionAceptada": "ninguna",
     "estadiaMaxima": null,
     "autoridadTransito": null,
     "emisorPIC": null,
     "fuentes": [
       {
-        "titulo": "Colección de Tratados de la ONU — Estado de la Convención sobre la Circulación por Carretera (Ginebra, 1949)",
-        "url": "https://treaties.un.org/Pages/ViewDetailsV.aspx?src=TREATY&mtdsg_no=XI-B-1&chapter=11&Temp=mtdsg5&clang=_en",
-        "consultado": "2025-03-02"
+        "titulo": "Citizens Information — International Driving Permit",
+        "url": "https://www.citizensinformation.ie/en/travel-and-recreation/motoring/driver-licensing/international-driving-permit",
+        "consultado": "2026-12-08"
       },
       {
-        "titulo": "Colección de Tratados de la ONU — Estado de la Convención sobre la Circulación Vial (Viena, 1968)",
-        "url": "https://treaties.un.org/Pages/ViewDetailsIII.aspx?src=TREATY&mtdsg_no=XI-B-19&chapter=11&Temp=mtdsg3&clang=_en",
-        "consultado": "2025-03-02"
+        "titulo": "World Law Digest — Legal Driving Age in Somalia Explained",
+        "url": "https://www.worldlawdigest.com/legal-age/driving/somalia",
+        "consultado": "2026-12-08"
+      },
+      {
+        "titulo": "Tyremap — Driving in Somalia",
+        "url": "https://tyremap.com/driving/somalia",
+        "consultado": "2026-12-08"
       }
     ],
-    "actualizado": null,
-    "ultimaRevision": null,
-    "verificado": false,
-    "historial": []
+    "actualizado": "2026-12-08",
+    "ultimaRevision": "2026-12-08",
+    "verificado": true,
+    "historial": [
+      {
+        "fecha": "2026-12-08",
+        "requisito": "obligatorio",
+        "origen": "gemini-3.6-flash + Tavily"
+      }
+    ],
+    "ultimoError": null,
+    "fallos": 0
   },
   {
     "iso2": "LK",
@@ -9983,28 +10098,37 @@
       "viena1968": false
     },
     "requisito": "sin-verificar",
-    "resumen": "Sudán no figura como parte de las convenciones de Ginebra (1949) ni de Viena (1968) en el registro de tratados de la ONU, así que las reglas para conductores extranjeros dependen de su legislación interna. Estamos verificando en fuentes oficiales qué documentación exige.",
-    "detalles": [],
-    "convencionAceptada": "ninguna",
+    "resumen": "No se dispone de información oficial de las autoridades de tránsito de Sudán ni de registros actualizados sobre su normativa para conductores extranjeros de Uruguay, Argentina u otros países del Mercosur. Aunque listados de entidades automovilísticas señalan que el Permiso Internacional de Conducir es aceptado en su territorio, no se pudo verificar la exigencia legal ni los requisitos exactos en fuentes gubernamentales.",
+    "detalles": [
+      "No se halló información en fuentes oficiales del gobierno de Sudán sobre el reconocimiento de licencias de conducir de Argentina, Uruguay u otros países del Mercosur.",
+      "Listados de asociaciones automovilísticas internacionales (como AATA) mencionan a Sudán entre los países que reconocen el Permiso Internacional de Conducir (PIC).",
+      "No fue posible determinar la estadía máxima permitida para conducir con licencia de turista en el país.",
+      "No se dispone de datos verificados sobre la autoridad nacional de tránsito sudanesa ni sobre la entidad local emisora del PIC.",
+      "Se sugiere a los viajeros consultar con la embajada o representación consular de Sudán antes de planificar la conducción en su territorio."
+    ],
+    "convencionAceptada": "desconocido",
     "estadiaMaxima": null,
     "autoridadTransito": null,
     "emisorPIC": null,
     "fuentes": [
       {
-        "titulo": "Colección de Tratados de la ONU — Estado de la Convención sobre la Circulación por Carretera (Ginebra, 1949)",
-        "url": "https://treaties.un.org/Pages/ViewDetailsV.aspx?src=TREATY&mtdsg_no=XI-B-1&chapter=11&Temp=mtdsg5&clang=_en",
-        "consultado": "2025-03-02"
-      },
-      {
-        "titulo": "Colección de Tratados de la ONU — Estado de la Convención sobre la Circulación Vial (Viena, 1968)",
-        "url": "https://treaties.un.org/Pages/ViewDetailsIII.aspx?src=TREATY&mtdsg_no=XI-B-19&chapter=11&Temp=mtdsg3&clang=_en",
-        "consultado": "2025-03-02"
+        "titulo": "American Automobile Touring Alliance — Countries Honoring International Driving Permits",
+        "url": "https://www.aataidp.com/countries",
+        "consultado": "2026-12-08"
       }
     ],
-    "actualizado": null,
-    "ultimaRevision": null,
+    "actualizado": "2026-12-08",
+    "ultimaRevision": "2026-12-08",
     "verificado": false,
-    "historial": []
+    "historial": [
+      {
+        "fecha": "2026-12-08",
+        "requisito": "sin-verificar",
+        "origen": "gemini-3.6-flash + Tavily"
+      }
+    ],
+    "ultimoError": null,
+    "fallos": 0
   },
   {
     "iso2": "SS",
@@ -10018,28 +10142,49 @@
       "viena1968": false
     },
     "requisito": "sin-verificar",
-    "resumen": "Sudán del Sur no figura como parte de las convenciones de Ginebra (1949) ni de Viena (1968) en el registro de tratados de la ONU, así que las reglas para conductores extranjeros dependen de su legislación interna. Estamos verificando en fuentes oficiales qué documentación exige.",
-    "detalles": [],
+    "resumen": "Sudán del Sur no es parte de las convenciones de tránsito de la ONU de 1949 ni de 1968. No existe información oficial clara sobre los requisitos exigidos a turistas extranjeros para conducir en su territorio con licencias nacionales o internacionales.",
+    "detalles": [
+      "Sudán del Sur no es estado firmante de la Convención de Ginebra de 1949 ni de la Convención de Viena de 1968.",
+      "El proyecto de ley vial de Sudán del Sur (Road Traffic and Safety Bill de 2012) menciona licencias internacionales y crea una Dirección de Tránsito Vial, pero las reglas operativas para turistas no están consolidadas.",
+      "Las asociaciones emisoras de Permiso Internacional de Conducir (como AATA) listan a Sudán pero no reconocen expresamente a Sudán del Sur.",
+      "Se recomienda a los viajeros consultar directamente con la embajada o consulado sursudanés correspondiente antes de intentar conducir en el país."
+    ],
     "convencionAceptada": "ninguna",
     "estadiaMaxima": null,
-    "autoridadTransito": null,
+    "autoridadTransito": {
+      "nombre": "Directorate of Roads Traffic (Laws of South Sudan)",
+      "url": "https://www.wto.org/english/thewto_e/acc_e/ssd_e/wtaccssd6_leg_51.pdf"
+    },
     "emisorPIC": null,
     "fuentes": [
       {
-        "titulo": "Colección de Tratados de la ONU — Estado de la Convención sobre la Circulación por Carretera (Ginebra, 1949)",
-        "url": "https://treaties.un.org/Pages/ViewDetailsV.aspx?src=TREATY&mtdsg_no=XI-B-1&chapter=11&Temp=mtdsg5&clang=_en",
-        "consultado": "2025-03-02"
+        "titulo": "WTO — Laws of South Sudan Road Traffic and Safety Bill 2012",
+        "url": "https://www.wto.org/english/thewto_e/acc_e/ssd_e/wtaccssd6_leg_51.pdf",
+        "consultado": "2026-12-08"
       },
       {
-        "titulo": "Colección de Tratados de la ONU — Estado de la Convención sobre la Circulación Vial (Viena, 1968)",
-        "url": "https://treaties.un.org/Pages/ViewDetailsIII.aspx?src=TREATY&mtdsg_no=XI-B-19&chapter=11&Temp=mtdsg3&clang=_en",
-        "consultado": "2025-03-02"
+        "titulo": "The Pavlovic Today — These Countries Still Refuse To Recognize International Driving Permits",
+        "url": "https://thepavlovictoday.com/these-countries-still-refuse-to-recognize-international-driving-permits",
+        "consultado": "2026-12-08"
+      },
+      {
+        "titulo": "American Automobile Touring Alliance — Countries",
+        "url": "https://www.aataidp.com/countries",
+        "consultado": "2026-12-08"
       }
     ],
-    "actualizado": null,
-    "ultimaRevision": null,
+    "actualizado": "2026-12-08",
+    "ultimaRevision": "2026-12-08",
     "verificado": false,
-    "historial": []
+    "historial": [
+      {
+        "fecha": "2026-12-08",
+        "requisito": "sin-verificar",
+        "origen": "gemini-3.6-flash + Tavily"
+      }
+    ],
+    "ultimoError": null,
+    "fallos": 0
   },
   {
     "iso2": "SE",
@@ -10421,24 +10566,60 @@
       "ginebra1949": false,
       "viena1968": true
     },
-    "requisito": "sin-verificar",
-    "resumen": "Tayikistán es parte de la Convención de Viena de 1968 de la ONU, por lo que reconoce el Permiso Internacional de Conducir modelo 1968. Estamos verificando en fuentes oficiales si lo exige a turistas.",
-    "detalles": [],
+    "requisito": "recomendado",
+    "resumen": "Se recomienda viajar a Tayikistán con el Permiso Internacional de Conducir junto a la licencia nacional. Diversas entidades internacionales y asociaciones automovilísticas reconocen la validez del PIC en el país, si bien no se dispone de normativas locales directas en las fuentes consultadas.",
+    "detalles": [
+      "Organismos de transporte y asociaciones automovilísticas internacionales (como AATA) reconocen el Permiso Internacional de Conducir en Tayikistán.",
+      "Al ser parte de la Convención de Viena de 1968, el modelo de PIC correspondiente es el de 1968.",
+      "El Permiso Internacional de Conducir no reemplaza a la licencia nacional; debe presentarse siempre junto con el carné original vigente.",
+      "La estancia turística máxima con visado electrónico estándar es de hasta 60 días.",
+      "Para circular por zonas específicas como la carretera del Pamir (región de GBAO) se requiere un permiso especial de viaje junto con el visado.",
+      "No se identificaron regulaciones locales específicas publicadas por las autoridades de tránsito de Tayikistán en las fuentes disponibles."
+    ],
     "convencionAceptada": "1968",
-    "estadiaMaxima": null,
-    "autoridadTransito": null,
-    "emisorPIC": null,
+    "estadiaMaxima": "Hasta 60 días (según visado de turista)",
+    "autoridadTransito": {
+      "nombre": "Sin verificar en las fuentes disponibles",
+      "url": null
+    },
+    "emisorPIC": {
+      "nombre": "Sin verificar en las fuentes disponibles",
+      "url": null
+    },
     "fuentes": [
       {
-        "titulo": "Colección de Tratados de la ONU — Estado de la Convención sobre la Circulación Vial (Viena, 1968)",
-        "url": "https://treaties.un.org/Pages/ViewDetailsIII.aspx?src=TREATY&mtdsg_no=XI-B-19&chapter=11&Temp=mtdsg3&clang=_en",
-        "consultado": "2025-03-02"
+        "titulo": "American Automobile Touring Alliance — Countries Honoring IDP",
+        "url": "https://www.aataidp.com/countries",
+        "consultado": "2026-12-08"
+      },
+      {
+        "titulo": "Texas Department of Public Safety — Driving Privilege Reciprocity",
+        "url": "https://www.dps.texas.gov/section/driver-license/driving-privilege-reciprocity",
+        "consultado": "2026-12-08"
+      },
+      {
+        "titulo": "Wisconsin Department of Transportation — Driving in WI with a foreign DL",
+        "url": "https://wisconsindot.gov/Pages/dmv/license-drvs/how-to-apply/foreign.aspx",
+        "consultado": "2026-12-08"
+      },
+      {
+        "titulo": "TravelDoc — Lo que debes saber al solicitar un visado electrónico para Tayikistán",
+        "url": "https://www.traveldoc.aero/es/noticias-y-gu%C3%ADas-de-viaje/gu%C3%ADas-de-viaje/lo-que-debes-saber-al-solicitar-un-visado-electr%C3%B3nico-para-tayikist%C3%A1n",
+        "consultado": "2026-12-08"
       }
     ],
-    "actualizado": null,
-    "ultimaRevision": null,
-    "verificado": false,
-    "historial": []
+    "actualizado": "2026-12-08",
+    "ultimaRevision": "2026-12-08",
+    "verificado": true,
+    "historial": [
+      {
+        "fecha": "2026-12-08",
+        "requisito": "recomendado",
+        "origen": "gemini-3.6-flash + Tavily"
+      }
+    ],
+    "ultimoError": null,
+    "fallos": 0
   },
   {
     "iso2": "TL",
@@ -10452,28 +10633,36 @@
       "viena1968": false
     },
     "requisito": "sin-verificar",
-    "resumen": "Timor Oriental no figura como parte de las convenciones de Ginebra (1949) ni de Viena (1968) en el registro de tratados de la ONU, así que las reglas para conductores extranjeros dependen de su legislación interna. Estamos verificando en fuentes oficiales qué documentación exige.",
-    "detalles": [],
-    "convencionAceptada": "ninguna",
+    "resumen": "Las fuentes oficiales disponibles no especifican de manera concluyente si Timor Oriental exige el Permiso Internacional de Conducir a turistas extranjeros. El Departamento de Asuntos Exteriores de Irlanda señala que todo conductor debe contar con una licencia de conducir vigente para la clase de vehículo correspondiente y contratar seguro automotor.",
+    "detalles": [
+      "El Departamento de Asuntos Exteriores de Irlanda establece que se debe portar una licencia de conducir vigente para la categoría del vehículo a manejar.",
+      "No se cuenta con información oficial que confirme si se exige un Permiso Internacional de Conducir ni cómo se regulan las licencias del Mercosur (Argentina, Uruguay, etc.).",
+      "Se aconseja contratar seguro para el vehículo de motor antes de circular.",
+      "Las recomendaciones de viaje gubernamentales señalan que las carreteras son de mala calidad y accidentadas, sugiriendo considerar la contratación de un chofer local."
+    ],
+    "convencionAceptada": "desconocido",
     "estadiaMaxima": null,
     "autoridadTransito": null,
     "emisorPIC": null,
     "fuentes": [
       {
-        "titulo": "Colección de Tratados de la ONU — Estado de la Convención sobre la Circulación por Carretera (Ginebra, 1949)",
-        "url": "https://treaties.un.org/Pages/ViewDetailsV.aspx?src=TREATY&mtdsg_no=XI-B-1&chapter=11&Temp=mtdsg5&clang=_en",
-        "consultado": "2025-03-02"
-      },
-      {
-        "titulo": "Colección de Tratados de la ONU — Estado de la Convención sobre la Circulación Vial (Viena, 1968)",
-        "url": "https://treaties.un.org/Pages/ViewDetailsIII.aspx?src=TREATY&mtdsg_no=XI-B-19&chapter=11&Temp=mtdsg3&clang=_en",
-        "consultado": "2025-03-02"
+        "titulo": "Department of Foreign Affairs of Ireland — Timor-Leste Travel Advice",
+        "url": "https://www.ireland.ie/en/dfa/overseas-travel/advice/timor-leste",
+        "consultado": "2026-12-08"
       }
     ],
-    "actualizado": null,
-    "ultimaRevision": null,
+    "actualizado": "2026-12-08",
+    "ultimaRevision": "2026-12-08",
     "verificado": false,
-    "historial": []
+    "historial": [
+      {
+        "fecha": "2026-12-08",
+        "requisito": "sin-verificar",
+        "origen": "gemini-3.6-flash + Tavily"
+      }
+    ],
+    "ultimoError": null,
+    "fallos": 0
   },
   {
     "iso2": "TG",
@@ -10487,23 +10676,37 @@
       "viena1968": false
     },
     "requisito": "sin-verificar",
-    "resumen": "Togo es parte de la Convención de Ginebra de 1949 de la ONU, por lo que reconoce el Permiso Internacional de Conducir modelo 1949. Estamos verificando en fuentes oficiales si lo exige a turistas.",
-    "detalles": [],
+    "resumen": "No se hallaron normativas oficiales ni detalles específicos del gobierno de Togo sobre los requisitos de conducción para turistas extranjeros. Sin embargo, organizaciones automovilísticas internacionales incluyen a Togo dentro de las naciones que reconocen el Permiso Internacional de Conducir bajo la Convención de Ginebra de 1949.",
+    "detalles": [
+      "No se encontró documentación oficial de autoridades de tránsito de Togo que detalle la exigencia legal del PIC para turistas.",
+      "El Permiso Internacional de Conducir bajo el modelo de la Convención de Ginebra de 1949 es reconocido para Togo según listas de asociaciones automovilísticas.",
+      "No hay datos verificados sobre el tiempo máximo permitido para manejar con licencia extranjera en territorio togolés.",
+      "No se confirman disposiciones específicas para licencias de Uruguay, Argentina u otros países del Mercosur.",
+      "Ante la falta de información oficial sobre alquileres o controles locales, se recomienda consultar previamente con la embajada o consulado correspondiente."
+    ],
     "convencionAceptada": "1949",
     "estadiaMaxima": null,
     "autoridadTransito": null,
     "emisorPIC": null,
     "fuentes": [
       {
-        "titulo": "Colección de Tratados de la ONU — Estado de la Convención sobre la Circulación por Carretera (Ginebra, 1949)",
-        "url": "https://treaties.un.org/Pages/ViewDetailsV.aspx?src=TREATY&mtdsg_no=XI-B-1&chapter=11&Temp=mtdsg5&clang=_en",
-        "consultado": "2025-03-02"
+        "titulo": "American Automobile Touring Alliance — Countries",
+        "url": "https://www.aataidp.com/countries",
+        "consultado": "2026-12-08"
       }
     ],
-    "actualizado": null,
-    "ultimaRevision": null,
+    "actualizado": "2026-12-08",
+    "ultimaRevision": "2026-12-08",
     "verificado": false,
-    "historial": []
+    "historial": [
+      {
+        "fecha": "2026-12-08",
+        "requisito": "sin-verificar",
+        "origen": "gemini-3.6-flash + Tavily"
+      }
+    ],
+    "ultimoError": null,
+    "fallos": 0
   },
   {
     "iso2": "TO",
