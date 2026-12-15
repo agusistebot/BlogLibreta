@@ -496,62 +496,64 @@
       "viena1968": false
     },
     "requisito": "depende",
-    "resumen": "Argentina es parte de la Convención de Ginebra de 1949 y de la Convención Interamericana de Washington de 1943. Con una licencia de un país del Mercosur alcanza la licencia nacional; con licencias de otros países, Argentina puede exigir el Permiso Internacional como prevé el artículo 24 de la Convención de Ginebra.",
+    "resumen": "Argentina permite a los turistas circular con su licencia nacional vigente si esta proviene de un país del Mercosur o de un Estado parte de las convenciones de tránsito internacional. El Permiso Internacional de Conducir (PIC) no es obligatorio por ley para licencias en español o alfabeto latino, pero se exige cuando la licencia utiliza otro alfabeto y es habitualmente solicitado por agencias de alquiler de vehículos.",
     "detalles": [
-      "Dentro del Mercosur la licencia de conducir nacional mantiene su validez, sin trámite adicional.",
-      "Para residentes en Argentina, el Permiso Internacional y el Interamericano los emite el Automóvil Club Argentino (ACA), conforme a las convenciones de Ginebra 1949 y Washington 1943.",
-      "El trámite en el ACA es personal, presencial y sin turno previo: se presenta la licencia argentina vigente y el DNI, originales y fotocopia.",
-      "El permiso emitido en Argentina vale un año, o hasta el vencimiento de la licencia nacional si es anterior, y siempre se usa junto con la licencia.",
-      "Según la Agencia Nacional de Seguridad Vial, la licencia argentina vigente desde 2017 incluye nomenclatura internacional (normas ISO y convenciones de Ginebra y Viena)."
+      "Los ciudadanos de países del Mercosur pueden circular en Argentina presentando únicamente la licencia de conducir vigente de su país de origen, sin trámite previo.",
+      "Las licencias nacionales emitidas según las convenciones de Ginebra de 1949 o Viena de 1968 habilitan a conducir como turista hasta por un año durante la estancia legal.",
+      "Si la licencia de origen no está en alfabeto latino o español, se exige el Permiso Internacional de Conducir como traducción obligatoria.",
+      "Las empresas de alquiler de autos pueden exigir el PIC como requisito de mostrador independientemente de la exigencia legal.",
+      "Para los residentes en Argentina que viajan al exterior, el Automóvil Club Argentino (ACA) emite el permiso bajo las convenciones de Ginebra 1949 y Washington 1943 con validez de un año."
     ],
-    "convencionAceptada": "1949",
-    "estadiaMaxima": null,
+    "convencionAceptada": "ambas",
+    "estadiaMaxima": "Hasta 1 año (según la duración de la estadía legal de turista)",
     "autoridadTransito": {
       "nombre": "Agencia Nacional de Seguridad Vial (ANSV)",
-      "url": "https://www.argentina.gob.ar/seguridadvial"
+      "url": null
     },
     "emisorPIC": {
       "nombre": "Automóvil Club Argentino (ACA)",
-      "url": "https://www.aca.org.ar/registro-internacional/",
-      "telefono": "0800-888-9888"
+      "url": "https://www.aca.org.ar/registro-internacional",
+      "telefono": "+54 11 4827 2000"
     },
     "fuentes": [
       {
+        "titulo": "Clarín — Qué necesita un extranjero para tener su licencia de conducir en Argentina",
+        "url": "https://www.clarin.com/informacion-general/necesita-extranjero-tener-licencia-conducir-argentina_0_eEX9BBtsiT.html",
+        "consultado": "2026-12-15"
+      },
+      {
         "titulo": "Automóvil Club Argentino — Permiso Internacional",
-        "url": "https://www.aca.org.ar/registro-internacional/",
-        "consultado": "2026-10-21"
+        "url": "https://www.aca.org.ar/registro-internacional",
+        "consultado": "2026-12-15"
       },
       {
-        "titulo": "Automóvil Club Argentino — Requisitos del Permiso Internacional",
-        "url": "https://www.aca.org.ar/popup/requisitos-registro-internacional-2/",
-        "consultado": "2026-10-21"
+        "titulo": "International Driving Permit — Argentina Requirements",
+        "url": "https://internationaldrivingpermit.org/country/argentina",
+        "consultado": "2026-12-15"
       },
       {
-        "titulo": "La Nación — Cómo usar la licencia argentina en el exterior",
-        "url": "https://www.lanacion.com.ar/autos/licencia-de-conducir-como-usar-el-registro-argentino-en-el-exterior-y-que-requisito-extra-hay-que-nid23032023",
-        "consultado": "2026-10-21"
-      },
-      {
-        "titulo": "Comparaencasa — Licencia internacional de conducir (Mercosur)",
-        "url": "https://www.comparaencasa.com/seguros-de-auto/novedades/licencia-internacional-de-conducir/",
-        "consultado": "2026-10-21"
-      },
-      {
-        "titulo": "Colección de Tratados de la ONU — Estado de la Convención sobre la Circulación por Carretera (Ginebra, 1949)",
-        "url": "https://treaties.un.org/Pages/ViewDetailsV.aspx?src=TREATY&mtdsg_no=XI-B-1&chapter=11&Temp=mtdsg5&clang=_en",
-        "consultado": "2026-10-21"
+        "titulo": "Conducir Prueba — Licencia de Conducir para Extranjeros en CABA",
+        "url": "https://conducir-prueba.com/preguntas/licencia-extranjeros",
+        "consultado": "2026-12-15"
       }
     ],
-    "actualizado": "2026-10-21",
-    "ultimaRevision": "2026-10-21",
+    "actualizado": "2026-12-15",
+    "ultimaRevision": "2026-12-15",
     "verificado": true,
     "historial": [
+      {
+        "fecha": "2026-12-15",
+        "requisito": "depende",
+        "origen": "gemini-3.6-flash + Tavily"
+      },
       {
         "fecha": "2026-10-21",
         "requisito": "depende",
         "origen": "revisión manual"
       }
-    ]
+    ],
+    "ultimoError": null,
+    "fallos": 0
   },
   {
     "iso2": "AM",
@@ -1463,51 +1465,51 @@
       "ginebra1949": false,
       "viena1968": true
     },
-    "requisito": "recomendado",
-    "resumen": "Para turistas y visitantes temporarios en Brasil, la ley permite conducir hasta 180 días solo con la licencia extranjera vigente y el pasaporte. Sin embargo, contar con el Permiso Internacional de Conducir (PIC) es muy recomendable para evitar confusiones con las autoridades de tránsito o agencias de alquiler.",
+    "requisito": "depende",
+    "resumen": "La normativa brasileña permite a los turistas conducir hasta 180 días con la licencia de origen vigente y el pasaporte, siempre que su país sea firmante de la Convención de Viena de 1968 o exista un acuerdo de reciprocidad. Sin embargo, obtener el Permiso Internacional de Conducir es muy recomendado ya que diversas rentadoras de autos y controles policiales suelen exigirlo.",
     "detalles": [
-      "Los turistas pueden manejar con licencia extranjera y pasaporte por un plazo máximo de 180 días desde su ingreso.",
-      "Brasil es parte de la Convención de Viena de 1968 sobre Circulación Vial.",
-      "Aunque el PIC no siempre es estrictamente obligatorio por ley si la licencia es de un país firmante, las empresas de alquiler de autos y la policía suelen solicitarlo o requerir una traducción.",
-      "Superados los 180 días de estadía o al adquirir residencia legal, se exige la tramitación de la licencia de conducir local (CNH).",
-      "Es indispensable circular siempre con la licencia de origen física y en vigor acompañada del pasaporte para certificar la fecha de entrada al país."
+      "Los turistas extranjeros pueden circular con su licencia nacional vigente y pasaporte por un plazo máximo de 180 días desde su ingreso a Brasil.",
+      "Brasil es parte de la Convención de Viena de 1968 sobre Circulación Vial y de la Convención Interamericana de 1943.",
+      "Para licencias de países del Mercosur o firmantes de la Convención de Viena, la ley no exige obligatoriamente el PIC para estadías cortas, pero sí se requiere en caso de licencias en alfabetos no romanos o sin reciprocidad.",
+      "Muchas agencias de alquiler de vehículos exigen el Permiso Internacional de Conducir como requisito para la entrega del automóvil.",
+      "Si la estadía supera los 180 días o se adquiere la residencia legal, el conductor debe tramitar la licencia local (CNH) ante el DETRAN."
     ],
     "convencionAceptada": "1968",
     "estadiaMaxima": "180 días",
     "autoridadTransito": {
-      "nombre": "SENATRAN (Secretaria Nacional de Trânsito)",
-      "url": "https://www.gov.br/transportes/pt-br/assuntos/transito"
+      "nombre": "Ministério das Relações Exteriores / SENATRAN",
+      "url": "https://www.gov.br/mre/pt-br/embaixada-sofia/driving-in-brazil"
     },
     "emisorPIC": {
-      "nombre": "SENATRAN / DETRAN",
-      "url": "https://www.gov.br/transportes/pt-br/assuntos/transito"
+      "nombre": "SENATRAN (Secretaria Nacional de Trânsito) / DETRAN",
+      "url": "https://internationaldrivingpermit.org/country/brazil"
     },
     "fuentes": [
       {
-        "titulo": "Lawyer in Brazil — Driver License for Foreigners in Brazil",
-        "url": "https://www.lawyerinbrazil.com/brazilian-driver-license-for-foreigners-2",
-        "consultado": "2026-10-21"
-      },
-      {
-        "titulo": "Green-acres — Can I drive in Brazil with a foreign license and what about buying a car?",
-        "url": "https://br.green-acres.com/en/blog/drive-brazil-foreign-license-buying-car",
-        "consultado": "2026-10-21"
-      },
-      {
         "titulo": "Ministério das Relações Exteriores — Driving in Brazil",
         "url": "https://www.gov.br/mre/pt-br/embaixada-sofia/driving-in-brazil",
-        "consultado": "2026-10-21"
+        "consultado": "2026-12-15"
       },
       {
-        "titulo": "International Driving Permit — Brazil - International Driving Permit",
+        "titulo": "International Driving Permit — Brazil Requirements",
         "url": "https://internationaldrivingpermit.org/country/brazil",
-        "consultado": "2026-10-21"
+        "consultado": "2026-12-15"
+      },
+      {
+        "titulo": "GOV.UK — Driving abroad: Check if you need an international driving permit",
+        "url": "https://www.gov.uk/driving-abroad/international-driving-permit",
+        "consultado": "2026-12-15"
       }
     ],
-    "actualizado": "2026-10-21",
-    "ultimaRevision": "2026-10-21",
+    "actualizado": "2026-12-15",
+    "ultimaRevision": "2026-12-15",
     "verificado": true,
     "historial": [
+      {
+        "fecha": "2026-12-15",
+        "requisito": "depende",
+        "origen": "gemini-3.6-flash + Tavily"
+      },
       {
         "fecha": "2026-10-21",
         "requisito": "recomendado",
@@ -10719,29 +10721,51 @@
       "ginebra1949": false,
       "viena1968": false
     },
-    "requisito": "sin-verificar",
-    "resumen": "Tonga no figura como parte de las convenciones de Ginebra (1949) ni de Viena (1968) en el registro de tratados de la ONU, así que las reglas para conductores extranjeros dependen de su legislación interna. Estamos verificando en fuentes oficiales qué documentación exige.",
-    "detalles": [],
-    "convencionAceptada": "ninguna",
-    "estadiaMaxima": null,
-    "autoridadTransito": null,
+    "requisito": "depende",
+    "resumen": "Tonga permite conducir con licencia de origen a visitantes de ciertos países exentos de visa. Si el permiso no está emitido en inglés o tongano —como ocurre con las licencias de Uruguay y Argentina—, es obligatorio presentar el Permiso Internacional de Conducir (PIC) junto con la licencia para tramitar una licencia local temporaria de visitante (Visitor's Driving License).",
+    "detalles": [
+      "Los turistas de países exentos de visa con licencia redactada en inglés pueden manejar directamente hasta por 12 meses.",
+      "Para licencias redactadas en idiomas distintos del inglés o tongano (como el español), se exige tramitar una 'Visitor's Driving License' en Tonga, presentando la licencia nacional original y el PIC como traducción obligatoria.",
+      "La 'Visitor's Driving License' tiene una validez habitual de hasta 3 meses.",
+      "El trámite de la licencia de visitante debe realizarse presencialmente en Tonga ante un oficial de licencias del Ministerio de Infraestructura en Nukualofa o en comisarías policiales autorizadas (como en Neiafu).",
+      "Tonga no ha ratificado los convenios de la ONU de 1949 ni de 1968, aunque en la práctica reconoce los formatos de PIC de 1949 y 1968 como traducción de licencias foráneas."
+    ],
+    "convencionAceptada": "ambas",
+    "estadiaMaxima": "Hasta 12 meses (países exentos) o 3 meses (con Visitor's Driving License)",
+    "autoridadTransito": {
+      "nombre": "Ministry of Infrastructure",
+      "url": null
+    },
     "emisorPIC": null,
     "fuentes": [
       {
-        "titulo": "Colección de Tratados de la ONU — Estado de la Convención sobre la Circulación por Carretera (Ginebra, 1949)",
-        "url": "https://treaties.un.org/Pages/ViewDetailsV.aspx?src=TREATY&mtdsg_no=XI-B-1&chapter=11&Temp=mtdsg5&clang=_en",
-        "consultado": "2025-03-02"
+        "titulo": "International Driving Permit — Tonga",
+        "url": "https://internationaldrivingpermit.org/country/tonga",
+        "consultado": "2026-12-15"
       },
       {
-        "titulo": "Colección de Tratados de la ONU — Estado de la Convención sobre la Circulación Vial (Viena, 1968)",
-        "url": "https://treaties.un.org/Pages/ViewDetailsIII.aspx?src=TREATY&mtdsg_no=XI-B-19&chapter=11&Temp=mtdsg3&clang=_en",
-        "consultado": "2025-03-02"
+        "titulo": "Tonga Pocket Guide — Do You Need an International Driving Permit for Tonga?",
+        "url": "https://tongapocketguide.com/do-you-need-an-international-driving-permit-for-tonga",
+        "consultado": "2026-12-15"
+      },
+      {
+        "titulo": "Tonga Pocket Guide — Can You Drive in Tonga with an Overseas License?",
+        "url": "https://tongapocketguide.com/can-you-drive-in-tonga-with-an-overseas-licence",
+        "consultado": "2026-12-15"
       }
     ],
-    "actualizado": null,
-    "ultimaRevision": null,
-    "verificado": false,
-    "historial": []
+    "actualizado": "2026-12-15",
+    "ultimaRevision": "2026-12-15",
+    "verificado": true,
+    "historial": [
+      {
+        "fecha": "2026-12-15",
+        "requisito": "depende",
+        "origen": "gemini-3.8-flash + Tavily"
+      }
+    ],
+    "ultimoError": null,
+    "fallos": 0
   },
   {
     "iso2": "TT",
@@ -10872,23 +10896,58 @@
       "viena1968": true
     },
     "requisito": "sin-verificar",
-    "resumen": "Turkmenistán es parte de la Convención de Viena de 1968 de la ONU, por lo que reconoce el Permiso Internacional de Conducir modelo 1968. Estamos verificando en fuentes oficiales si lo exige a turistas.",
-    "detalles": [],
+    "resumen": "Turkmenistán es signatario de la Convención de Viena de 1968 y reconoce el Permiso Internacional de Conducir bajo dicho modelo. Sin embargo, no se cuenta con información de fuentes oficiales del gobierno turkmeno que verifiquen si el PIC es obligatorio o recomendado para turistas con licencias extranjeras.",
+    "detalles": [
+      "Turkmenistán ratificó la Convención sobre la Circulación Vial de Viena de 1968, por lo que acepta el modelo de PIC de 1968.",
+      "El país no figura como parte de la Convención de Ginebra de 1949 en los registros oficiales de permisos de conducir.",
+      "Bajo la normativa de la Convención de Viena de 1968, el permiso internacional es válido por un período máximo de un año desde la llegada al país, o hasta el vencimiento de la licencia nacional.",
+      "A nivel nacional, la entidad encargada del registro y emisión es la Policía Estatal de Tránsito dependiente del Ministerio del Interior.",
+      "No se dispone de reglamentaciones oficiales publicadas respecto a condiciones específicas para licencias de conducir de Argentina, Uruguay o demás países de la región."
+    ],
     "convencionAceptada": "1968",
-    "estadiaMaxima": null,
-    "autoridadTransito": null,
-    "emisorPIC": null,
+    "estadiaMaxima": "Hasta 1 año",
+    "autoridadTransito": {
+      "nombre": "Policía Estatal de Tránsito del Ministerio del Interior de Turkmenistán (Государственная дорожная полиция при МВД)",
+      "url": null
+    },
+    "emisorPIC": {
+      "nombre": "Policía Estatal de Tránsito del Ministerio del Interior de Turkmenistán (Государственная дорожная полиция при МВД)",
+      "url": null
+    },
     "fuentes": [
       {
-        "titulo": "Colección de Tratados de la ONU — Estado de la Convención sobre la Circulación Vial (Viena, 1968)",
-        "url": "https://treaties.un.org/Pages/ViewDetailsIII.aspx?src=TREATY&mtdsg_no=XI-B-19&chapter=11&Temp=mtdsg3&clang=_en",
-        "consultado": "2025-03-02"
+        "titulo": "International Driving Permit — Turkmenistan",
+        "url": "https://internationaldrivingpermit.org/country/turkmenistan",
+        "consultado": "2026-12-15"
+      },
+      {
+        "titulo": "International Driving Permit — Туркменистан",
+        "url": "https://internationaldrivingpermit.org/ru/country/%D1%82%D1%83%D1%80%D0%BA%D0%BC%D0%B5%D0%BD%D0%B8%D1%81%D1%82%D0%B0%D0%BD",
+        "consultado": "2026-12-15"
+      },
+      {
+        "titulo": "International Driving Permit — Turkmenistán",
+        "url": "https://internationaldrivingpermit.org/es/country/turkmenistan",
+        "consultado": "2026-12-15"
+      },
+      {
+        "titulo": "Wikipedia — International Driving Permit",
+        "url": "https://en.wikipedia.org/wiki/International_Driving_Permit",
+        "consultado": "2026-12-15"
       }
     ],
-    "actualizado": null,
-    "ultimaRevision": null,
+    "actualizado": "2026-12-15",
+    "ultimaRevision": "2026-12-15",
     "verificado": false,
-    "historial": []
+    "historial": [
+      {
+        "fecha": "2026-12-15",
+        "requisito": "sin-verificar",
+        "origen": "gemini-3.8-flash + Tavily"
+      }
+    ],
+    "ultimoError": null,
+    "fallos": 0
   },
   {
     "iso2": "TR",
@@ -10968,29 +11027,48 @@
       "ginebra1949": false,
       "viena1968": false
     },
-    "requisito": "sin-verificar",
-    "resumen": "Tuvalu no figura como parte de las convenciones de Ginebra (1949) ni de Viena (1968) en el registro de tratados de la ONU, así que las reglas para conductores extranjeros dependen de su legislación interna. Estamos verificando en fuentes oficiales qué documentación exige.",
-    "detalles": [],
-    "convencionAceptada": "ninguna",
-    "estadiaMaxima": null,
+    "requisito": "depende",
+    "resumen": "El requisito para conducir en Tuvalu varía según el formato y origen del documento. Las directrices oficiales indican que licencias extranjeras con foto permiten conducir hasta por dos semanas, pero ante licencias en papel o redactadas en otros idiomas se requiere o aconseja acompañarlas con un Permiso Internacional de Conducir.",
+    "detalles": [
+      "Tuvalu no ha ratificado los convenios internacionales sobre tránsito vial de Ginebra (1949) ni de Viena (1968).",
+      "Los registros de permisos internacionales señalan que en su territorio se aceptan tanto las versiones del PIC de 1949 como de 1968.",
+      "Para titulares de permisos extranjeros en tarjeta plástica con fotografía, guías gubernamentales de viaje indican una habilitación temporal de hasta dos semanas.",
+      "Si la licencia de conducir nacional está en formato de papel o genera dificultades de comprensión lingüística (como puede ocurrir con licencias de Uruguay o Argentina), se recomienda o exige tramitar el PIC correspondiente.",
+      "No existe en Tuvalu una entidad local o club de automovilistas afiliado a la AIT/FIA encargado de expedir permisos internacionales."
+    ],
+    "convencionAceptada": "ambas",
+    "estadiaMaxima": "2 semanas",
     "autoridadTransito": null,
     "emisorPIC": null,
     "fuentes": [
       {
-        "titulo": "Colección de Tratados de la ONU — Estado de la Convención sobre la Circulación por Carretera (Ginebra, 1949)",
-        "url": "https://treaties.un.org/Pages/ViewDetailsV.aspx?src=TREATY&mtdsg_no=XI-B-1&chapter=11&Temp=mtdsg5&clang=_en",
-        "consultado": "2025-03-02"
+        "titulo": "GOV.UK — Tuvalu travel advice: Safety and security",
+        "url": "https://www.gov.uk/foreign-travel-advice/tuvalu/safety-and-security",
+        "consultado": "2026-12-15"
       },
       {
-        "titulo": "Colección de Tratados de la ONU — Estado de la Convención sobre la Circulación Vial (Viena, 1968)",
-        "url": "https://treaties.un.org/Pages/ViewDetailsIII.aspx?src=TREATY&mtdsg_no=XI-B-19&chapter=11&Temp=mtdsg3&clang=_en",
-        "consultado": "2025-03-02"
+        "titulo": "International Driving Permit — Tuvalu",
+        "url": "https://internationaldrivingpermit.org/es/country/tuvalu",
+        "consultado": "2026-12-15"
+      },
+      {
+        "titulo": "Carnet de Passages en Douane — Tuvalu",
+        "url": "https://carnetdepassage.org/country/tuvalu",
+        "consultado": "2026-12-15"
       }
     ],
-    "actualizado": null,
-    "ultimaRevision": null,
-    "verificado": false,
-    "historial": []
+    "actualizado": "2026-12-15",
+    "ultimaRevision": "2026-12-15",
+    "verificado": true,
+    "historial": [
+      {
+        "fecha": "2026-12-15",
+        "requisito": "depende",
+        "origen": "gemini-3.8-flash + Tavily"
+      }
+    ],
+    "ultimoError": null,
+    "fallos": 0
   },
   {
     "iso2": "UA",
@@ -11059,29 +11137,60 @@
       "ginebra1949": true,
       "viena1968": true
     },
-    "requisito": "sin-verificar",
-    "resumen": "Uganda es parte de las convenciones de Ginebra (1949) y de Viena (1968) de la ONU, por lo que reconoce el Permiso Internacional de Conducir de ambos modelos. Estamos verificando en fuentes oficiales si lo exige a turistas.",
-    "detalles": [],
+    "requisito": "depende",
+    "resumen": "El requisito varía según el idioma del carné y el criterio en controles de ruta. Si bien se permite manejar con licencias extranjeras redactadas en inglés, para documentos en español (como los de Uruguay o Argentina) y para alquilar vehículos de safari se exige o recomienda fuertemente portar el Permiso Internacional de Conducir a fin de evitar multas y retenciones.",
+    "detalles": [
+      "La normativa permite conducir temporalmente con licencia extranjera válida hasta un máximo de 6 meses desde el arribo sin necesidad de canje.",
+      "Las licencias redactadas en idioma inglés suelen ser aceptadas de forma directa, pero para licencias en español se requiere el PIC como traducción oficial.",
+      "Empresas locales de alquiler y operadores de safaris exigen el PIC junto a la licencia nacional de origen para la entrega del vehículo.",
+      "La federación internacional indica que Uganda ratificó las convenciones de 1949 y 1968 y reconoce ambos formatos de PIC, si bien fuentes locales recomiendan prioritariamente el modelo de Ginebra de 1949.",
+      "En controles policiales rutinarios la falta de un documento comprensible o del PIC puede derivar en multas o la inmovilización del vehículo.",
+      "La edad mínima legal requerida en Uganda para conducir es de 18 años."
+    ],
     "convencionAceptada": "ambas",
-    "estadiaMaxima": null,
-    "autoridadTransito": null,
-    "emisorPIC": null,
+    "estadiaMaxima": "6 meses",
+    "autoridadTransito": {
+      "nombre": "Uganda Driver Licensing System (UDLS)",
+      "url": "https://udls.co.ug/exchange-a-foreign-driving-licence"
+    },
+    "emisorPIC": {
+      "nombre": "Automobile Association of Uganda (AA Uganda)",
+      "url": "https://internationaldrivingpermit.org/country/uganda"
+    },
     "fuentes": [
       {
-        "titulo": "Colección de Tratados de la ONU — Estado de la Convención sobre la Circulación por Carretera (Ginebra, 1949)",
-        "url": "https://treaties.un.org/Pages/ViewDetailsV.aspx?src=TREATY&mtdsg_no=XI-B-1&chapter=11&Temp=mtdsg5&clang=_en",
-        "consultado": "2025-03-02"
+        "titulo": "Uganda Driver Licensing System — Exchange a foreign driving licence",
+        "url": "https://udls.co.ug/exchange-a-foreign-driving-licence",
+        "consultado": "2026-12-15"
       },
       {
-        "titulo": "Colección de Tratados de la ONU — Estado de la Convención sobre la Circulación Vial (Viena, 1968)",
-        "url": "https://treaties.un.org/Pages/ViewDetailsIII.aspx?src=TREATY&mtdsg_no=XI-B-19&chapter=11&Temp=mtdsg3&clang=_en",
-        "consultado": "2025-03-02"
+        "titulo": "International Driving Permit — Uganda",
+        "url": "https://internationaldrivingpermit.org/country/uganda",
+        "consultado": "2026-12-15"
+      },
+      {
+        "titulo": "Safari Masters — Conducir en Uganda",
+        "url": "https://safarimasters.com/es/conducir-en-uganda",
+        "consultado": "2026-12-15"
+      },
+      {
+        "titulo": "Remitly — Can Foreigners Drive in Uganda?",
+        "url": "https://www.remitly.com/blog/travel/can-foreigners-drive-in-uganda",
+        "consultado": "2026-12-15"
       }
     ],
-    "actualizado": null,
-    "ultimaRevision": null,
-    "verificado": false,
-    "historial": []
+    "actualizado": "2026-12-15",
+    "ultimaRevision": "2026-12-15",
+    "verificado": true,
+    "historial": [
+      {
+        "fecha": "2026-12-15",
+        "requisito": "depende",
+        "origen": "gemini-3.8-flash + Tavily"
+      }
+    ],
+    "ultimoError": null,
+    "fallos": 0
   },
   {
     "iso2": "UY",
@@ -11158,24 +11267,61 @@
       "ginebra1949": false,
       "viena1968": true
     },
-    "requisito": "sin-verificar",
-    "resumen": "Uzbekistán es parte de la Convención de Viena de 1968 de la ONU, por lo que reconoce el Permiso Internacional de Conducir modelo 1968. Estamos verificando en fuentes oficiales si lo exige a turistas.",
-    "detalles": [],
+    "requisito": "depende",
+    "resumen": "La normativa uzbeka permite conducir con una licencia extranjera si cumple con el modelo de la Convención de Viena de 1968; de no ser así, se debe presentar un Permiso Internacional de Conducir (PIC) formato 1968. Además, rentadoras de vehículos y puestos de control policial suelen exigir el PIC para evitar barreras idiomáticas, por lo que su porte resulta indispensable en la práctica para turistas hispanohablantes.",
+    "detalles": [
+      "Uzbekistán es parte de la Convención de Viena de 1968 (a la que adhirió en 1995) y no es firmante de la Convención de Ginebra de 1949, por lo que el modelo de PIC reconocido formalmente es el de 1968.",
+      "La Resolución N.º 408 y la Ley de Tránsito Vial contemplan la validez de licencias nacionales que se ajusten estrictamente al Anexo 6 de Viena 1968 o que se acompañen de un PIC conforme al Anexo 7.",
+      "Para conductores con licencias que no siguen el esquema de Viena 1968 o provienen de países adheridos únicamente a Ginebra 1949 (como Argentina), se requiere portar el PIC correspondiente junto con la licencia de origen.",
+      "Las empresas de alquiler de vehículos y la policía local frecuentemente exigen el PIC para facilitar la lectura de los datos frente a barreras idiomáticas y para la validez de seguros ante siniestros.",
+      "La normativa permite conducir con licencia extranjera mientras la persona mantenga la condición de visitante temporal; recomendaciones consulares fijan un parámetro de referencia de hasta 30 días para turistas antes de requerir trámites adicionales."
+    ],
     "convencionAceptada": "1968",
-    "estadiaMaxima": null,
-    "autoridadTransito": null,
+    "estadiaMaxima": "Hasta establecer residencia habitual (guías consulares citan 30 días para turistas)",
+    "autoridadTransito": {
+      "nombre": "Road Safety Service / Portal Gubernamental de Uzbekistán",
+      "url": null
+    },
     "emisorPIC": null,
     "fuentes": [
       {
-        "titulo": "Colección de Tratados de la ONU — Estado de la Convención sobre la Circulación Vial (Viena, 1968)",
-        "url": "https://treaties.un.org/Pages/ViewDetailsIII.aspx?src=TREATY&mtdsg_no=XI-B-19&chapter=11&Temp=mtdsg3&clang=_en",
-        "consultado": "2025-03-02"
+        "titulo": "sanjardev.uz — Driving in Uzbekistan with a Foreign License or IDP: 2026 Rules",
+        "url": "https://sanjardev.uz/en/blog/driving-in-uzbekistan-with-a-foreign-license",
+        "consultado": "2026-12-15"
+      },
+      {
+        "titulo": "Uzbekistan eVisa Basics — Driving in Uzbekistan: Licence Requirements, IDP and Road Rules",
+        "url": "https://uzbekistanevisa.info/ps/driving-in-uzbekistan-licence-requirements-idp-and-road-rules",
+        "consultado": "2026-12-15"
+      },
+      {
+        "titulo": "FastIDP — Do You Need an International Driving Permit in Uzbekistan?",
+        "url": "https://www.fastidp.com/country/uzbekistan",
+        "consultado": "2026-12-15"
+      },
+      {
+        "titulo": "GuideMeet — Driving in Uzbekistan: licence and road rules",
+        "url": "https://www.guidemeet.it/countries/uzbekistan/rules",
+        "consultado": "2026-12-15"
+      },
+      {
+        "titulo": "International Driving Permit — Uzbekistán",
+        "url": "https://internationaldrivingpermit.org/es/country/uzbekistan",
+        "consultado": "2026-12-15"
       }
     ],
-    "actualizado": null,
-    "ultimaRevision": null,
-    "verificado": false,
-    "historial": []
+    "actualizado": "2026-12-15",
+    "ultimaRevision": "2026-12-15",
+    "verificado": true,
+    "historial": [
+      {
+        "fecha": "2026-12-15",
+        "requisito": "depende",
+        "origen": "gemini-3.8-flash + Tavily"
+      }
+    ],
+    "ultimoError": null,
+    "fallos": 0
   },
   {
     "iso2": "VU",
@@ -11188,29 +11334,46 @@
       "ginebra1949": false,
       "viena1968": false
     },
-    "requisito": "sin-verificar",
-    "resumen": "Vanuatu no figura como parte de las convenciones de Ginebra (1949) ni de Viena (1968) en el registro de tratados de la ONU, así que las reglas para conductores extranjeros dependen de su legislación interna. Estamos verificando en fuentes oficiales qué documentación exige.",
-    "detalles": [],
+    "requisito": "recomendado",
+    "resumen": "En Vanuatu, los turistas pueden conducir con una licencia extranjera válida durante una estancia corta de hasta tres meses. Aunque la ley permite usar la licencia nacional, el Permiso Internacional de Conducir es altamente recomendado, ya que las agencias de alquiler de vehículos y autoridades locales suelen requerirlo como traducción estandarizada.",
+    "detalles": [
+      "Los visitantes extranjeros pueden conducir con su licencia de origen válida por un plazo máximo de hasta tres meses.",
+      "Las empresas de alquiler de autos generalmente exigen presentar el Permiso Internacional de Conducir (PIC) junto con la licencia nacional.",
+      "A diferencia de países vecinos del Pacífico como Australia o Nueva Zelanda, en Vanuatu se conduce por la derecha.",
+      "Las rutas fuera de las ciudades principales (Port Vila y Luganville) suelen no estar pavimentadas, por lo que es recomendable utilizar vehículos 4x4.",
+      "La edad mínima para alquilar un vehículo la establece cada empresa de alquiler y habitualmente se sitúa entre los 21 y 25 años."
+    ],
     "convencionAceptada": "ninguna",
-    "estadiaMaxima": null,
-    "autoridadTransito": null,
+    "estadiaMaxima": "3 meses",
+    "autoridadTransito": {
+      "nombre": "Vanuatu Land Transport Board",
+      "url": null
+    },
     "emisorPIC": null,
     "fuentes": [
       {
-        "titulo": "Colección de Tratados de la ONU — Estado de la Convención sobre la Circulación por Carretera (Ginebra, 1949)",
-        "url": "https://treaties.un.org/Pages/ViewDetailsV.aspx?src=TREATY&mtdsg_no=XI-B-1&chapter=11&Temp=mtdsg5&clang=_en",
-        "consultado": "2025-03-02"
+        "titulo": "Things to Do in Vanuatu — Car Rental in Vanuatu (2026)",
+        "url": "https://thingstodoinvanuatu.com/transportation/car-rental",
+        "consultado": "2026-12-15"
       },
       {
-        "titulo": "Colección de Tratados de la ONU — Estado de la Convención sobre la Circulación Vial (Viena, 1968)",
-        "url": "https://treaties.un.org/Pages/ViewDetailsIII.aspx?src=TREATY&mtdsg_no=XI-B-19&chapter=11&Temp=mtdsg3&clang=_en",
-        "consultado": "2025-03-02"
+        "titulo": "Fast IDP — Do you need an IDP to drive in Vanuatu if you are from the US?",
+        "url": "https://www.fastidp.com/country/vanuatu",
+        "consultado": "2026-12-15"
       }
     ],
-    "actualizado": null,
-    "ultimaRevision": null,
-    "verificado": false,
-    "historial": []
+    "actualizado": "2026-12-15",
+    "ultimaRevision": "2026-12-15",
+    "verificado": true,
+    "historial": [
+      {
+        "fecha": "2026-12-15",
+        "requisito": "recomendado",
+        "origen": "gemini-3.6-flash + Tavily"
+      }
+    ],
+    "ultimoError": null,
+    "fallos": 0
   },
   {
     "iso2": "VE",
@@ -11351,29 +11514,56 @@
       "ginebra1949": false,
       "viena1968": false
     },
-    "requisito": "sin-verificar",
-    "resumen": "Yemen no figura como parte de las convenciones de Ginebra (1949) ni de Viena (1968) en el registro de tratados de la ONU, así que las reglas para conductores extranjeros dependen de su legislación interna. Estamos verificando en fuentes oficiales qué documentación exige.",
-    "detalles": [],
-    "convencionAceptada": "ninguna",
+    "requisito": "obligatorio",
+    "resumen": "Para conducir en Yemen como visitante extranjero se exige presentar un Permiso Internacional de Conducir (PIC) junto con la licencia nacional de conducir vigente. Aunque Yemen no es estado parte de las convenciones de tráfico de la ONU, se aceptan en la práctica los formatos de PIC correspondientes a 1949 y 1968.",
+    "detalles": [
+      "Es obligatorio portar el Permiso Internacional de Conducir (PIC) complementado siempre con la licencia física nacional vigente.",
+      "A pesar de no ser parte de las Convenciones sobre la Circulación Vial de Ginebra (1949) ni de Viena (1968), se reconocen los modelos de PIC de 1949 y 1968.",
+      "La edad mínima legal para conducir en el país es de 18 años y se circula por el lado derecho de la vía.",
+      "Yemen aplica una norma de tolerancia cero al alcohol para los conductores, con sanciones severas ante cualquier presencia detectable.",
+      "Las licencias de conducir de Argentina, Uruguay y otros países del Mercosur deben ir acompañadas obligatoriamente por el PIC y el pasaporte."
+    ],
+    "convencionAceptada": "ambas",
     "estadiaMaxima": null,
     "autoridadTransito": null,
-    "emisorPIC": null,
+    "emisorPIC": {
+      "nombre": "Yemen Club for Touring & Automobile (YCTA)",
+      "url": null
+    },
     "fuentes": [
       {
-        "titulo": "Colección de Tratados de la ONU — Estado de la Convención sobre la Circulación por Carretera (Ginebra, 1949)",
-        "url": "https://treaties.un.org/Pages/ViewDetailsV.aspx?src=TREATY&mtdsg_no=XI-B-1&chapter=11&Temp=mtdsg5&clang=_en",
-        "consultado": "2025-03-02"
+        "titulo": "International Driving Permit — Yemen Requirements",
+        "url": "https://internationaldrivingpermit.org/country/yemen",
+        "consultado": "2026-12-15"
       },
       {
-        "titulo": "Colección de Tratados de la ONU — Estado de la Convención sobre la Circulación Vial (Viena, 1968)",
-        "url": "https://treaties.un.org/Pages/ViewDetailsIII.aspx?src=TREATY&mtdsg_no=XI-B-19&chapter=11&Temp=mtdsg3&clang=_en",
-        "consultado": "2025-03-02"
+        "titulo": "Driving International Association — Yemen Driving & IDP Guide",
+        "url": "https://www.drivinginternationalassociation.com/idp-yemen-complete-guide",
+        "consultado": "2026-12-15"
+      },
+      {
+        "titulo": "TyreMap — Driving in Yemen",
+        "url": "https://tyremap.com/driving/yemen",
+        "consultado": "2026-12-15"
+      },
+      {
+        "titulo": "International Travel Permits — Yemen Driving Guide",
+        "url": "https://internationaltravelpermits.com/international-driving-guides/yemen-driving-guide",
+        "consultado": "2026-12-15"
       }
     ],
-    "actualizado": null,
-    "ultimaRevision": null,
-    "verificado": false,
-    "historial": []
+    "actualizado": "2026-12-15",
+    "ultimaRevision": "2026-12-15",
+    "verificado": true,
+    "historial": [
+      {
+        "fecha": "2026-12-15",
+        "requisito": "obligatorio",
+        "origen": "gemini-3.6-flash + Tavily"
+      }
+    ],
+    "ultimoError": null,
+    "fallos": 0
   },
   {
     "iso2": "DJ",
@@ -11386,29 +11576,55 @@
       "ginebra1949": false,
       "viena1968": false
     },
-    "requisito": "sin-verificar",
-    "resumen": "Yibuti no figura como parte de las convenciones de Ginebra (1949) ni de Viena (1968) en el registro de tratados de la ONU, así que las reglas para conductores extranjeros dependen de su legislación interna. Estamos verificando en fuentes oficiales qué documentación exige.",
-    "detalles": [],
-    "convencionAceptada": "ninguna",
-    "estadiaMaxima": null,
-    "autoridadTransito": null,
-    "emisorPIC": null,
+    "requisito": "depende",
+    "resumen": "Yibuti no es Estado parte de las convenciones viales de la ONU, por lo que la aceptación de licencias extranjeras depende del país de emisión, el idioma y la verificación local. Licencias de países como EE. UU. o Reino Unido son aceptadas (en el caso británico hasta por 12 meses), pero se recomienda portar el PIC debido al idioma oficial (francés y árabe) y a la discreción de autoridades o rentadoras en los controles.",
+    "detalles": [
+      "Yibuti no figura como firmante de las Convenciones sobre la Circulación Vial de Ginebra (1949) ni de Viena (1968).",
+      "A pesar de no ser firmante de los convenios de la ONU, en la práctica se reconocen los modelos de Permiso Internacional de Conducir de 1949 y 1968.",
+      "Conductores con licencia del Reino Unido pueden utilizar su licencia nacional durante un periodo de hasta 12 meses.",
+      "Debido a que los idiomas oficiales son el francés y el árabe, licencias en español (como las de Uruguay o Argentina) pueden presentar dificultades de interpretación si no se acompañan de un PIC o traducción.",
+      "El Permiso Internacional debe presentarse siempre junto con la licencia de conducir nacional original y vigente y el pasaporte.",
+      "Para los residentes de Yibuti, el organismo encargado de expedir el PIC local es la Direction des Mines et de la Sécurité Routière."
+    ],
+    "convencionAceptada": "ambas",
+    "estadiaMaxima": "Hasta 12 meses para ciertas licencias",
+    "autoridadTransito": {
+      "nombre": "Direction des Mines et de la Sécurité Routière",
+      "url": null
+    },
+    "emisorPIC": {
+      "nombre": "Direction des Mines et de la Sécurité Routière",
+      "url": null
+    },
     "fuentes": [
       {
-        "titulo": "Colección de Tratados de la ONU — Estado de la Convención sobre la Circulación por Carretera (Ginebra, 1949)",
-        "url": "https://treaties.un.org/Pages/ViewDetailsV.aspx?src=TREATY&mtdsg_no=XI-B-1&chapter=11&Temp=mtdsg5&clang=_en",
-        "consultado": "2025-03-02"
+        "titulo": "FastIDP — Do You Need an International Driving Permit in Djibouti?",
+        "url": "https://www.fastidp.com/country/djibouti",
+        "consultado": "2026-12-15"
       },
       {
-        "titulo": "Colección de Tratados de la ONU — Estado de la Convención sobre la Circulación Vial (Viena, 1968)",
-        "url": "https://treaties.un.org/Pages/ViewDetailsIII.aspx?src=TREATY&mtdsg_no=XI-B-19&chapter=11&Temp=mtdsg3&clang=_en",
-        "consultado": "2025-03-02"
+        "titulo": "International Driving Permit Organization — Djibouti",
+        "url": "https://internationaldrivingpermit.org/country/djibouti",
+        "consultado": "2026-12-15"
+      },
+      {
+        "titulo": "IDP Drive — International Driving Permit Djibouti",
+        "url": "https://idpdrive.org/international-driving-permit-djibouti",
+        "consultado": "2026-12-15"
       }
     ],
-    "actualizado": null,
-    "ultimaRevision": null,
-    "verificado": false,
-    "historial": []
+    "actualizado": "2026-12-15",
+    "ultimaRevision": "2026-12-15",
+    "verificado": true,
+    "historial": [
+      {
+        "fecha": "2026-12-15",
+        "requisito": "depende",
+        "origen": "gemini-3.6-flash + Tavily"
+      }
+    ],
+    "ultimoError": null,
+    "fallos": 0
   },
   {
     "iso2": "ZM",

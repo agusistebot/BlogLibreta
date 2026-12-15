@@ -1,37 +1,43 @@
 {
-  "ultimaEjecucion": "2026-12-07T23:53:55.683Z",
+  "ultimaEjecucion": "2026-12-15T07:46:53.777Z",
   "modelo": "gemini-3.6-flash + Tavily",
   "paisesActualizados": [
-    "WS",
-    "ST",
-    "SL",
-    "SY",
-    "SO",
-    "SD",
-    "SS",
-    "TJ",
-    "TL",
-    "TG"
+    "TO",
+    "TM",
+    "TV",
+    "UG",
+    "UZ",
+    "VU",
+    "YE",
+    "DJ",
+    "BR",
+    "AR"
   ],
   "errores": [],
-  "post": "ruta-de-los-pueblos-blancos-andalucia",
+  "post": "great-ocean-road-en-auto-melbourne-warrnambool",
   "cortado": false,
   "semana": {
-    "id": "2026-W50",
+    "id": "2026-W51",
     "paises": [
-      "WS",
-      "ST",
-      "SL",
-      "SY",
-      "SO",
-      "SD",
-      "SS",
-      "TJ",
-      "TL",
-      "TG"
+      "TO",
+      "TM",
+      "TV",
+      "UG",
+      "UZ",
+      "VU",
+      "YE",
+      "DJ",
+      "BR",
+      "AR"
     ]
   },
   "ejecuciones": [
+    {
+      "fecha": "2026-12-15T07:46:53.777Z",
+      "paises": 10,
+      "errores": 0,
+      "post": "great-ocean-road-en-auto-melbourne-warrnambool"
+    },
     {
       "fecha": "2026-12-07T23:53:55.683Z",
       "paises": 10,
