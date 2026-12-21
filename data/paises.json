@@ -2165,52 +2165,56 @@
       "viena1968": false
     },
     "requisito": "recomendado",
-    "resumen": "Los turistas pueden conducir en Chile utilizando su licencia nacional vigente junto con el pasaporte durante el plazo de su permiso de turismo (habitualmente hasta 90 días). Si bien no es estrictamente obligatorio por ley general para todas las nacionalidades, el Permiso Internacional de Conducir (PIC) es muy recomendado para facilitar los controles policiales y los trámites con empresas de alquiler de vehículos o aseguradoras.",
+    "resumen": "En Chile no es obligatorio que los turistas porten el Permiso Internacional de Conducir si cuentan con su licencia de conducir nacional física y vigente junto con el pasaporte. No obstante, se recomienda llevarlo para agilizar controles policiales de Carabineros y cumplir con posibles exigencias de agencias de alquiler de vehículos y aseguradoras.",
     "detalles": [
-      "Los visitantes extranjeros pueden manejar legalmente con su licencia de origen durante la vigencia de su permiso de turismo (generalmente hasta 90 días).",
-      "El país reconoce el modelo de la Convención de Ginebra de 1949, aceptando el PIC correspondiente.",
-      "Para alquilar un automóvil o contratar seguros de viaje y de accidentes, las agencias suelen requerir o recomendar la presentación de un permiso internacional junto con la licencia nacional.",
-      "Es obligatorio portar en todo momento el documento original de la licencia de conducir junto con el pasaporte para acreditar la condición de turista ante Carabineros de Chile.",
-      "Los ciudadanos de países del Mercosur (como Argentina y Uruguay) cuentan con facilidades de tránsito y acuerdos bilaterales de reconocimiento de licencias, pero se aconseja consultar los requisitos específicos de las empresas de alquiler de autos.",
-      "Quienes obtengan un estatus de residencia en Chile pierden el derecho a conducir con licencia extranjera y deben tramitar de forma obligatoria la licencia de conducir local chilena."
+      "La Ley de Tránsito (Ley 18.290, art. 5) faculta a los turistas extranjeros a conducir con la licencia válida y vigente expedida según las leyes de su país de origen.",
+      "El período habilitado para conducir como turista coincide con el permiso de permanencia transitoria, generalmente de hasta 90 días (prorrogable por 90 días más).",
+      "Chile reconoce formalmente los permisos internacionales expedidos conforme a la Convención de Ginebra de 1949 (Ley de Tránsito, art. 59).",
+      "Para los conductores de Argentina, Uruguay y otros países del Mercosur, su licencia nacional es admitida durante la estadía turística, existiendo además convenios de reciprocidad en caso de tramitar el canje posterior.",
+      "Al adquirir estatus de residencia temporal o definitiva, cesa el permiso de conducir con licencia extranjera y es obligatorio tramitar la licencia de conducir chilena."
     ],
     "convencionAceptada": "1949",
-    "estadiaMaxima": "Hasta 90 días (duración del permiso de turismo)",
+    "estadiaMaxima": "Hasta 90 días (duración de la autorización de turismo, prorrogable)",
     "autoridadTransito": {
-      "nombre": "Comisión Nacional de Seguridad de Tránsito (CONASET)",
+      "nombre": "Comisión Nacional de Seguridad de Tránsito (CONASET) / Ministerio de Transportes y Telecomunicaciones",
       "url": null
     },
     "emisorPIC": {
       "nombre": "Automóvil Club de Chile (ACCHI)",
-      "url": null,
+      "url": "https://www.automovilclub.cl/permiso-internacional-de-conducir",
       "telefono": "+56 600 464 4040"
     },
     "fuentes": [
       {
-        "titulo": "Expat Focus — Chile Driving Licenses",
-        "url": "https://www.expatfocus.com/chile/guide/chile-driving-licenses",
-        "consultado": "2026-10-21"
+        "titulo": "ChileAtiende — Permiso Internacional de Conducir (PIC)",
+        "url": "https://www.chileatiende.gob.cl/fichas/4724-licencia-de-conducir-internacional",
+        "consultado": "2026-12-21"
       },
       {
-        "titulo": "Remitly — Can Foreigners Drive in Chile?",
-        "url": "https://www.remitly.com/blog/travel/can-foreigners-drive-in-chile",
-        "consultado": "2026-10-21"
+        "titulo": "Is It Legal In Chile — Licencia Extranjera en Chile: Sí — Cómo Funciona",
+        "url": "https://isitlegalinchile.com/es/licencia-conducir",
+        "consultado": "2026-12-21"
       },
       {
-        "titulo": "U.S. Embassy in Chile — Driving in Chile",
-        "url": "https://cl.usembassy.gov/driving-in-chile",
-        "consultado": "2026-10-21"
+        "titulo": "Escuela Vial — Licencia de conducir extranjera en Chile: licencia internacional, turistas y canje",
+        "url": "https://www.escuelavial.cl/materiales/extranjeros",
+        "consultado": "2026-12-21"
       },
       {
-        "titulo": "International Driving Permit — Chile International Driving Permit Information",
-        "url": "https://internationaldrivingpermit.org/country/chile",
-        "consultado": "2026-10-21"
+        "titulo": "Automóvil Club de Chile — Permiso Internacional de Conducir",
+        "url": "https://www.automovilclub.cl/permiso-internacional-de-conducir",
+        "consultado": "2026-12-21"
       }
     ],
-    "actualizado": "2026-10-21",
-    "ultimaRevision": "2026-10-21",
+    "actualizado": "2026-12-21",
+    "ultimaRevision": "2026-12-21",
     "verificado": true,
     "historial": [
+      {
+        "fecha": "2026-12-21",
+        "requisito": "recomendado",
+        "origen": "gemini-3.8-flash + Tavily"
+      },
       {
         "fecha": "2026-10-21",
         "requisito": "recomendado",
@@ -3487,50 +3491,62 @@
       "viena1968": false
     },
     "requisito": "depende",
-    "resumen": "En España, el requisito del Permiso Internacional de Conducir depende del país de origen de la licencia. Para turistas con licencias redactadas en castellano, como las de Argentina o Uruguay, la licencia nacional es válida por estancias cortas, aunque se recomienda obtener el permiso internacional por prevención y porque algunas empresas de alquiler lo exigen.",
+    "resumen": "El requisito del PIC en España depende del país de origen y el idioma de la licencia. Los conductores con registro de la UE/EEE o de países hispanohablantes con acuerdos bilaterales (como Argentina o Uruguay) pueden circular temporalmente con su carnet nacional vigente. Sin embargo, para licencias en otros idiomas o sin convenio, el PIC es obligatorio, y las empresas de alquiler de coches suelen solicitarlo preventivamente.",
     "detalles": [
-      "Las licencias extranjeras redactadas en castellano o acompañadas de traducción oficial son válidas para conducir temporalmente en España.",
-      "Para turistas con estancias inferiores a 90 días, los ciudadanos con licencia de Argentina pueden circular con su tarjeta física nacional, aunque se recomienda tramitar la internacional.",
-      "El Permiso Internacional de Conducir tiene una validez improrrogable de un año y siempre debe presentarse acompañado de la licencia nacional en vigor y el pasaporte.",
-      "Las empresas de alquiler de vehículos en España suelen exigir el Permiso Internacional de Conducir a conductores extracomunitarios.",
-      "España reconoce los modelos de convenios internacionales de tráfico y la autoridad nacional encargada de la regulación es la Dirección General de Tráfico (DGT)."
+      "Los turistas de países miembros de la Unión Europea y del Espacio Económico Europeo (EEE) pueden conducir únicamente con su licencia nacional vigente sin trámites adicionales.",
+      "Los ciudadanos de países con convenios de reciprocidad con España (como Argentina, Uruguay, Chile, Colombia, entre otros) pueden circular como turistas con su licencia física nacional en español.",
+      "Para permisos emitidos en alfabetos no latinos o países de habla no hispana sin acuerdo bilateral, es indispensable contar con el Permiso Internacional de Conducir o una traducción jurada oficial.",
+      "El plazo para conducir como visitante con licencia extranjera suele situarse entre 3 y 6 meses (limitado generalmente a la estancia legal autorizada de hasta 90 días en el espacio Schengen).",
+      "España ratificó el Convenio de Ginebra de 1949 y es signataria de la Convención de Viena de 1968, aceptando en su territorio tanto el modelo de PIC de 1949 como el de 1968.",
+      "Aunque la legislación española acepte ciertas licencias nacionales directamente, muchas compañías de alquiler de vehículos exigen el PIC a conductores extracomunitarios al momento de retirar el coche."
     ],
-    "convencionAceptada": "1949",
-    "estadiaMaxima": "Hasta 90 días para turistas o un máximo de 6 meses desde la adquisición de la residencia legal.",
+    "convencionAceptada": "ambas",
+    "estadiaMaxima": "3 a 6 meses (habitualmente 90 días por visado de turista)",
     "autoridadTransito": {
       "nombre": "Dirección General de Tráfico (DGT)",
-      "url": "https://www.dgt.es"
+      "url": null
     },
     "emisorPIC": {
-      "nombre": "Jefaturas Provinciales de Tráfico",
-      "url": "https://www.dgt.es"
+      "nombre": "Dirección General de Tráfico (Jefaturas Provinciales de Tráfico)",
+      "url": null,
+      "telefono": "060"
     },
     "fuentes": [
       {
-        "titulo": "DGT - Conducir con un permiso extranjero",
-        "url": "https://www.dgt.es/nuestros-servicios/permisos-de-conducir/permisos-extranjeros-y-de-fuerzas-y-cuerpos-de-seguridad/conducir-con-un-permiso-extranjero",
-        "consultado": "2026-10-21"
+        "titulo": "International Driving Permit — Spain Country Information",
+        "url": "https://internationaldrivingpermit.org/country/spain",
+        "consultado": "2026-12-21"
       },
       {
-        "titulo": "DGT - Conducir en el extranjero, permiso internacional",
-        "url": "https://www.dgt.es/nuestros-servicios/permisos-de-conducir/validez-de-tu-permiso-permiso-internacional",
-        "consultado": "2026-10-21"
+        "titulo": "Gestoría Trámites DGT — ¿Se puede conducir en España como turista? Te explicamos cómo",
+        "url": "https://gestoriatramitesdgt.es/se-puede-conducir-en-espana-como-turista-te-explicamos-como",
+        "consultado": "2026-12-21"
       },
       {
-        "titulo": "spain.info - Driving in Spain. Regulations and info",
-        "url": "https://www.spain.info/en/travel-tips/driving-regulations",
-        "consultado": "2026-10-21"
+        "titulo": "LawAndTrends — ¿Quién necesita un Permiso Internacional de Conducir en España?",
+        "url": "https://www.lawandtrends.com/noticias/general/quien-necesita-un-permiso-internacional-de-conducir-en-espana-1.html",
+        "consultado": "2026-12-21"
       },
       {
-        "titulo": "Consulado General en Madrid - Conducir en España con una Licencia de Conducir argentina",
-        "url": "https://cmadr.cancilleria.gob.ar/es/06-conducir-en-espa%C3%B1a-con-una-licencia-de-conducir-argentina-0",
-        "consultado": "2026-10-21"
+        "titulo": "Expat Focus — Spain - Driving Licenses",
+        "url": "https://www.expatfocus.com/guide/spain-driving-licenses",
+        "consultado": "2026-12-21"
+      },
+      {
+        "titulo": "Relotus Relocation — Driving Licence in Spain 2027: How to Get One as a Foreigner",
+        "url": "https://relotus-relocation.com/en/journal/how-to-get-a-driving-licence-in-spain",
+        "consultado": "2026-12-21"
       }
     ],
-    "actualizado": "2026-10-21",
-    "ultimaRevision": "2026-10-21",
+    "actualizado": "2026-12-21",
+    "ultimaRevision": "2026-12-21",
     "verificado": true,
     "historial": [
+      {
+        "fecha": "2026-12-21",
+        "requisito": "depende",
+        "origen": "gemini-3.8-flash + Tavily"
+      },
       {
         "fecha": "2026-10-21",
         "requisito": "depende",
@@ -3552,50 +3568,55 @@
       "viena1968": false
     },
     "requisito": "depende",
-    "resumen": "Estados Unidos no exige de forma uniforme un Permiso Internacional de Conducir a nivel federal, ya que las leyes de tránsito son estatales. Sin embargo, el requisito depende del estado que se visite y del idioma de la licencia, siendo muy recomendado o obligatorio si la licencia no está en inglés.",
+    "resumen": "Estados Unidos no cuenta con una normativa de tránsito uniforme a nivel federal, ya que cada estado define sus propias reglas. La mayoría de los estados permite a los turistas conducir con la licencia de su país de origen, pero exigen o recomiendan de forma enfática portar el Permiso Internacional de Conducir (PIC) si la licencia no está en inglés, requisito que además solicitan las agencias de alquiler de vehículos.",
     "detalles": [
-      "El país es parte de la Convención de Ginebra de 1949 y reconoce dicho modelo de PIC.",
-      "Para turistas de Argentina, Uruguay y otros países, la validez de la licencia extranjera para conducir suele extenderse hasta un año desde la llegada, según el estado.",
-      "Las empresas de alquiler de autos y ciertos estados exigen el PIC o una traducción oficial si la licencia nacional no está redactada en inglés.",
-      "El PIC nunca reemplaza a la licencia nacional; ambos documentos deben presentarse de manera conjunta.",
-      "Estados Unidos no emite PIC a visitantes extranjeros; este debe gestionarse obligatoriamente en el país de origen antes de viajar."
+      "Las regulaciones dependen de cada estado: los turistas pueden conducir con la licencia válida de su país durante su estadía legal autorizada (generalmente hasta 90 días con exención de visa/ESTA, hasta 6 meses con visa de turista, o hasta 1 año según el estado).",
+      "Si la licencia de conducir de origen no está redactada en idioma inglés, la mayoría de las autoridades estatales y agencias de alquiler exigen un Permiso Internacional de Conducir o traducción certificada.",
+      "Estados Unidos es parte de la Convención de Ginebra de 1949 (y no de la Convención de Viena de 1968), por lo que reconoce y emite el modelo de PIC bajo la convención de 1949, con vigencia máxima de un año.",
+      "El PIC funciona exclusivamente como una traducción oficial complementaria y nunca reemplaza a la licencia nacional física original; ambos documentos deben presentarse juntos.",
+      "El permiso debe tramitarse obligatoriamente en el país emisor de la licencia antes de iniciar el viaje, dado que Estados Unidos no expide permisos internacionales a turistas extranjeros."
     ],
     "convencionAceptada": "1949",
-    "estadiaMaxima": "Hasta 1 año (varía según el estado)",
+    "estadiaMaxima": "Duración de la estadía legal de turista (generalmente 90 días a 6 meses; hasta 1 año según el estado)",
     "autoridadTransito": {
-      "nombre": "Departamento de Transporte de los Estados Unidos (U.S. Department of Transportation)",
+      "nombre": "Departamento de Vehículos Motorizados (DMV de cada estado) / Departamento de Transporte de los Estados Unidos",
       "url": null
     },
     "emisorPIC": {
-      "nombre": "Asociación Estadounidense del Automóvil (AAA) / Alianza Americana de Turismo Automovilístico (AATA)",
-      "url": "https://www.aaa.com/vacation/idpf.html"
+      "nombre": "American Automobile Association (AAA) / American Automobile Touring Alliance (AATA)",
+      "url": "https://internationaldrivingpermit.org?p=501"
     },
     "fuentes": [
       {
-        "titulo": "USAGov en Español — Conozca qué necesita para conducir en Estados Unidos con licencia del extranjero",
-        "url": "https://www.usa.gov/es/extranjeros-requistos-conducir-estados-unidos",
-        "consultado": "2026-10-21"
+        "titulo": "Infobae — Estos son los requisitos para manejar siendo extranjero en Estados Unidos",
+        "url": "https://www.infobae.com/estados-unidos/2026/04/16/estos-son-los-requisitos-para-manejar-siendo-extranjero-en-estados-unidos",
+        "consultado": "2026-12-21"
       },
       {
-        "titulo": "USAGov en Español — Infórmese sobre la licencia de conducir internacional para ciudadanos estadounidenses",
-        "url": "https://www.usa.gov/es/licencia-conducir-internacional",
-        "consultado": "2026-10-21"
+        "titulo": "LegalClarity — How Long Can You Drive With an International License in the USA?",
+        "url": "https://legalclarity.org/how-long-can-you-drive-with-an-international-license-in-the-usa",
+        "consultado": "2026-12-21"
       },
       {
-        "titulo": "Wisconsin DMV — Driving in WI with a foreign DL",
-        "url": "https://wisconsindot.gov/Pages/dmv/license-drvs/how-to-apply/foreign.aspx",
-        "consultado": "2026-10-21"
+        "titulo": "Expat Focus — United States - Driving Licenses",
+        "url": "https://www.expatfocus.com/united-states/guide/united-states-driving-licenses",
+        "consultado": "2026-12-21"
       },
       {
-        "titulo": "Texas Department of Public Safety — Driving Privilege Reciprocity",
-        "url": "https://www.dps.texas.gov/section/driver-license/driving-privilege-reciprocity",
-        "consultado": "2026-10-21"
+        "titulo": "International Driving Permit — United States of America",
+        "url": "https://internationaldrivingpermit.org?p=501",
+        "consultado": "2026-12-21"
       }
     ],
-    "actualizado": "2026-10-21",
-    "ultimaRevision": "2026-10-21",
+    "actualizado": "2026-12-21",
+    "ultimaRevision": "2026-12-21",
     "verificado": true,
     "historial": [
+      {
+        "fecha": "2026-12-21",
+        "requisito": "depende",
+        "origen": "gemini-3.8-flash + Tavily"
+      },
       {
         "fecha": "2026-10-21",
         "requisito": "depende",
@@ -3956,46 +3977,56 @@
       "ginebra1949": true,
       "viena1968": true
     },
-    "requisito": "recomendado",
-    "resumen": "En Francia se exige por ley que las licencias extranjeras no europeas estén redactadas en francés o se acompañen de una traducción oficial o un Permiso Internacional de Conducir (PIC). Aunque algunos turistas pueden circular temporalmente sin él si su licencia cumple con los requisitos, se recomienda fuertemente llevar el PIC para evitar inconvenientes ante autoridades o empresas de alquiler.",
+    "requisito": "depende",
+    "resumen": "Para conducir en Francia como turista con una licencia no perteneciente a la Unión Europea o al EEE, la normativa exige que el documento esté redactado en francés o se acompañe de un Permiso Internacional de Conducir (PIC) o una traducción oficial legalizada. Para turistas de Uruguay, Argentina y otros países hispanohablantes, contar con el PIC es indispensable si la licencia original está únicamente en español.",
     "detalles": [
-      "Francia reconoce tanto la Convención de Ginebra de 1949 como la de Viena de 1968.",
-      "Para estancias turísticas o cortas (menores a 185 días), se permite conducir con licencia extranjera válida junto al PIC o traducción.",
-      "Las empresas de alquiler de vehículos suelen solicitar el Permiso Internacional de Conducir al momento de retirar el automóvil.",
-      "No contar con los documentos exigidos ante un control policial puede derivar en sanciones, multas o problemas con el seguro.",
-      "Los residentes permanentes de países fuera de la UE deben realizar el canje de la licencia tras un año de residencia."
+      "Francia ratificó tanto la Convención de Ginebra de 1949 como la de Viena de 1968, por lo que reconoce los permisos internacionales emitidos bajo cualquiera de estos dos convenios.",
+      "Las licencias de países fuera de la UE/EEE deben estar vigentes y acompañarse obligatoriamente del PIC o de una traducción oficial con apostilla o legalización.",
+      "El permiso internacional debe presentarse siempre junto con la licencia de conducir nacional de origen; no tiene validez legal de forma aislada.",
+      "Durante estancias cortas de turismo, los visitantes pueden conducir durante la vigencia de su estadía legal (generalmente hasta 90 días dentro del espacio Schengen); quienes establezcan residencia deben canjear la licencia dentro del primer año.",
+      "Las empresas de alquiler de vehículos y los controles policiales suelen exigir el PIC para verificar licencias extranjeras emitidas fuera del bloque europeo."
     ],
     "convencionAceptada": "ambas",
-    "estadiaMaxima": "185 días para turistas",
+    "estadiaMaxima": "Estancia corta (turismo hasta 90 días; 1 año si se establece residencia)",
     "autoridadTransito": {
-      "nombre": "Ministère de l'Intérieur (Sécurité Routière)",
-      "url": null
+      "nombre": "Ministère de l'Intérieur / Service-Public",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F1459?lang=en"
     },
     "emisorPIC": {
-      "nombre": "French State (Ministry of the Interior) via ANTS",
-      "url": null
+      "nombre": "France Titres (ANTS) - Ministère de l'Intérieur",
+      "url": "https://www.service-public.fr/particuliers/vosdroits/F11534?lang=en"
     },
     "fuentes": [
       {
-        "titulo": "Remitly — Can Foreigners Drive in France?",
-        "url": "https://www.remitly.com/blog/travel/can-foreigners-drive-in-france",
-        "consultado": "2026-10-21"
+        "titulo": "Service-Public — Driving in France with a foreigners license for a short stay or the duration of studies",
+        "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F1459?lang=en",
+        "consultado": "2026-12-21"
       },
       {
-        "titulo": "Business France — Exchanging a foreign driving license in France",
-        "url": "https://welcome.businessfrance.fr/en/setting-up-a-business/recruiting-international-talent/facilitating-the-relocation-of-employees-to-france/exchanging-a-foreign-driving-license-in-france",
-        "consultado": "2026-10-21"
+        "titulo": "Service-Public — International license to drive abroad",
+        "url": "https://www.service-public.fr/particuliers/vosdroits/F11534?lang=en",
+        "consultado": "2026-12-21"
       },
       {
-        "titulo": "International Driving Permit — France International Driving Permit Information",
-        "url": "https://internationaldrivingpermit.org/country/france",
-        "consultado": "2026-10-21"
+        "titulo": "International Driving Permit — Francia",
+        "url": "https://internationaldrivingpermit.org/es/country/francia",
+        "consultado": "2026-12-21"
+      },
+      {
+        "titulo": "The Connexion — Do I need an international driving permit for a holiday to France?",
+        "url": "https://www.connexionfrance.com/practical/do-i-need-an-international-driving-permit-for-a-holiday-to-france/217052",
+        "consultado": "2026-12-21"
       }
     ],
-    "actualizado": "2026-10-21",
-    "ultimaRevision": "2026-10-21",
+    "actualizado": "2026-12-21",
+    "ultimaRevision": "2026-12-21",
     "verificado": true,
     "historial": [
+      {
+        "fecha": "2026-12-21",
+        "requisito": "depende",
+        "origen": "gemini-3.8-flash + Tavily"
+      },
       {
         "fecha": "2026-10-21",
         "requisito": "recomendado",
@@ -5409,51 +5440,61 @@
       "viena1968": true
     },
     "requisito": "obligatorio",
-    "resumen": "Italia exige a los turistas con licencias de conducir de fuera de la Unión Europea que presenten un Permiso Internacional de Conducir válido o una traducción oficial al italiano, junto con su licencia nacional. Esta obligación está establecida en el Código de la Circulación (Codice della Strada).",
+    "resumen": "Para manejar en Italia con una licencia de un país ajeno a la Unión Europea (como Argentina o Uruguay), es obligatorio portar el Permiso Internacional de Conducir o una traducción jurada al italiano, según el artículo 135 del Código de Circulación. El permiso debe exhibirse siempre junto con la licencia de origen vigente, tanto ante las autoridades policiales como en las empresas de alquiler.",
     "detalles": [
-      "Los visitantes de fuera de la UE deben llevar obligatoriamente el permiso internacional o una traducción jurada junto con su licencia nacional.",
-      "Italia reconoce tanto el modelo de la Convención de Ginebra de 1949 como el de la Convención de Viena de 1968.",
-      "Para estancias cortas o turismo, la licencia extranjera acompañada del permiso internacional es válida hasta por un año o hasta que expire la licencia.",
-      "Las empresas de alquiler de vehículos exigen habitualmente la presentación del permiso internacional junto con la licencia de conducir original.",
-      "No contar con el permiso internacional al ser requerido en controles de tránsito puede derivar en multas y sanciones por parte de las autoridades.",
-      "La autoridad nacional de transporte en Italia es el Ministerio de Infraestructuras y Transportes."
+      "El Código de Circulación italiano (Codice della Strada, art. 135) impone a los titulares de licencias emitidas fuera de la UE o EEE la obligación de acompañarlas de un permiso internacional o traducción oficial.",
+      "Italia reconoce y emite tanto los permisos bajo la Convención de Ginebra de 1949 como los de la Convención de Viena de 1968.",
+      "Los turistas no residentes pueden conducir temporalmente con su licencia y el permiso internacional por un período máximo de hasta un año desde el ingreso al país.",
+      "Conducir sin el permiso internacional o la traducción certificada puede acarrear multas que oscilan entre 409 y 1637 euros, además del posible secuestro del vehículo.",
+      "Las agencias de alquiler de vehículos exigen de forma habitual la presentación del permiso internacional para entregar el automóvil a ciudadanos no comunitarios.",
+      "El permiso internacional no es un documento autónomo; solo es válido si se exhibe junto con la licencia plástica nacional original."
     ],
     "convencionAceptada": "ambas",
-    "estadiaMaxima": "1 año para no residentes",
+    "estadiaMaxima": "Hasta 1 año",
     "autoridadTransito": {
       "nombre": "Ministerio de Infraestructuras y Transportes (Motorizzazione Civile)",
       "url": null
     },
     "emisorPIC": {
-      "nombre": "Automobile Club d'Italia (ACI)",
+      "nombre": "Motorizzazione Civile / Automobile Club d'Italia (ACI)",
       "url": null
     },
     "fuentes": [
       {
-        "titulo": "Remitly — Can Foreigners Drive in Italy?",
-        "url": "https://www.remitly.com/blog/travel/can-foreigners-drive-in-italy",
-        "consultado": "2026-10-21"
+        "titulo": "Arletti Partners — Conducir en Italia con licencia extranjera",
+        "url": "https://arlettipartners.com/es/conducir-en-italia-con-licencia-extranjera",
+        "consultado": "2026-12-21"
       },
       {
-        "titulo": "ILF Law Firm — Driving in Italy as an American: Understanding the Legalities",
-        "url": "https://italylawfirms.com/en/driving-in-italy-as-an-american-understanding-the-legalities",
-        "consultado": "2026-10-21"
+        "titulo": "Clarín — Conducir en el exterior: cómo sacar el registro internacional y cuánto cuesta",
+        "url": "https://www.clarin.com/servicios/conducir-exterior-sacar-registro-internacional-cuesta-2025_0_OqV7YFRm7l.html",
+        "consultado": "2026-12-21"
       },
       {
-        "titulo": "International Driving Permit — Italy - International Driving Permit",
-        "url": "https://internationaldrivingpermit.org/country/italy",
-        "consultado": "2026-10-21"
+        "titulo": "International Driving Permit — Italy and Vatican City Country Information",
+        "url": "https://internationaldrivingpermit.org/country/italy-and-vatican-city",
+        "consultado": "2026-12-21"
       },
       {
-        "titulo": "Italia.it — Conducir en Italia: requisitos y consejos",
-        "url": "https://www.italia.it/es/italia/que-hacer/tutto-quello-che-ce-da-sapere-per-guidare-in-italia-regole-stradali-consigli-e-informazioni-utili",
-        "consultado": "2026-10-21"
+        "titulo": "Italy on Foot — Do You Need an International Driver’s License in Italy?",
+        "url": "https://italyonfoot.com/italy/do-you-need-an-international-drivers-license-in-italy",
+        "consultado": "2026-12-21"
+      },
+      {
+        "titulo": "Trayectis — Guide to Driving in Italy with an Argentinian License: Requirements and Steps",
+        "url": "https://www.trayectis.com/en/blog/guide-to-driving-in-italy-with-an-argentinian-license-requirements-and-steps",
+        "consultado": "2026-12-21"
       }
     ],
-    "actualizado": "2026-10-21",
-    "ultimaRevision": "2026-10-21",
+    "actualizado": "2026-12-21",
+    "ultimaRevision": "2026-12-21",
     "verificado": true,
     "historial": [
+      {
+        "fecha": "2026-12-21",
+        "requisito": "obligatorio",
+        "origen": "gemini-3.8-flash + Tavily"
+      },
       {
         "fecha": "2026-10-21",
         "requisito": "obligatorio",
@@ -7171,47 +7212,61 @@
       "ginebra1949": false,
       "viena1968": false
     },
-    "requisito": "recomendado",
-    "resumen": "Los turistas pueden conducir en México utilizando la licencia de su país de origen durante su estadía sin necesidad de un permiso local. El Permiso Internacional de Conducir no es obligatorio por ley general, pero resulta útil y recomendable en casos donde el documento no esté en alfabeto latino o presente formatos poco comunes.",
+    "requisito": "no-requerido",
+    "resumen": "México no exige el Permiso Internacional de Conducir a los turistas extranjeros. Quienes visiten el país pueden circular legalmente con la licencia vigente de su país de origen y su pasaporte durante su estancia turística. El PIC no es obligatorio por ley, aunque resulta conveniente si la licencia no está en alfabeto latino o si carece de fotografía clara.",
     "detalles": [
-      "Los turistas pueden manejar con su licencia nacional vigente durante toda su estadía temporal.",
-      "El Permiso Internacional de Conducir (PIC) actúa como una traducción oficial y facilita los controles con las autoridades locales.",
-      "Las agencias de alquiler de autos suelen aceptar licencias de América Latina y otros continentes si se encuentran en buen estado y legibles.",
-      "México reconoce y acepta el modelo de la Convención de Viena de 1968.",
-      "El PIC no reemplaza a la licencia nacional, por lo que ambos documentos deben presentarse de manera conjunta."
+      "Los reglamentos de tránsito en México reconocen la validez de las licencias expedidas en el extranjero a los turistas que porten pasaporte vigente.",
+      "El permiso internacional no es obligatorio; las agencias de alquiler de autos y las autoridades aceptan licencias de Uruguay, Argentina y demás países de América Latina redactadas en español o alfabeto latino.",
+      "El período máximo habilitado para conducir con licencia extranjera como turista es de hasta 180 días, vinculado a la estancia migratoria autorizada.",
+      "Si una persona adquiere residencia temporal o definitiva en México, debe tramitar una licencia local en la secretaría de movilidad del estado correspondiente.",
+      "México no ratificó las convenciones de Ginebra de 1949 ni de Viena de 1968 sobre circulación vial, encontrándose adherido a la Convención Interamericana de 1943."
     ],
-    "convencionAceptada": "1968",
-    "estadiaMaxima": "Durante toda la estadía como turista",
+    "convencionAceptada": "ninguna",
+    "estadiaMaxima": "Hasta 180 días (equivalente a la estancia de turista)",
     "autoridadTransito": {
-      "nombre": "Secretaría de Relaciones Exteriores",
-      "url": "https://www.gob.mx/sre"
+      "nombre": "Secretaría de Infraestructura, Comunicaciones y Transportes (SICT)",
+      "url": null
     },
     "emisorPIC": {
-      "nombre": "ANA Automóvil Club de México A.C.",
-      "url": "https://www.licenciainternacional.com.mx",
-      "telefono": "+52 5524-8017"
+      "nombre": "ANA Automóvil Club A. C.",
+      "url": "https://www.ana.com.mx"
     },
     "fuentes": [
       {
-        "titulo": "Hertz México — Driver's license in Mexico 2026: a guide for foreigners",
-        "url": "https://www.hertzmexico.com/en/blog/experiences/driver's-license-in-mexico-2026:-a-guide-for-foreigners",
-        "consultado": "2026-10-21"
+        "titulo": "FIA IDP — México",
+        "url": "https://internationaldrivingpermit.org/es/country/mexico",
+        "consultado": "2026-12-21"
       },
       {
-        "titulo": "International Driving Permit — Mexico International Driving Permit Information",
-        "url": "https://internationaldrivingpermit.org/country/mexico",
-        "consultado": "2026-10-21"
+        "titulo": "Licencia Internacional México — Preguntas frecuentes sobre la licencia internacional",
+        "url": "https://licenciainternacional.mx/preguntas-frecuentes.html",
+        "consultado": "2026-12-21"
       },
       {
-        "titulo": "Licencia Internacional México — ANA Automóvil Club de México, A. C.",
-        "url": "https://www.licenciainternacional.com.mx",
-        "consultado": "2026-10-21"
+        "titulo": "Wise — Licencia de conducir para extranjeros en México",
+        "url": "https://wise.com/mx/blog/licencia-conducir-extranjeros-mexico",
+        "consultado": "2026-12-21"
+      },
+      {
+        "titulo": "Holafly — Driving in Mexico: Tips and requirements",
+        "url": "https://esim.holafly.com/trip-planning/driving-mexico",
+        "consultado": "2026-12-21"
+      },
+      {
+        "titulo": "Expat Focus — Mexico Driving Licenses",
+        "url": "https://www.expatfocus.com/mexico/guide/mexico-driving-licenses",
+        "consultado": "2026-12-21"
       }
     ],
-    "actualizado": "2026-10-21",
-    "ultimaRevision": "2026-10-21",
+    "actualizado": "2026-12-21",
+    "ultimaRevision": "2026-12-21",
     "verificado": true,
     "historial": [
+      {
+        "fecha": "2026-12-21",
+        "requisito": "no-requerido",
+        "origen": "gemini-3.8-flash + Tavily"
+      },
       {
         "fecha": "2026-10-21",
         "requisito": "recomendado",
@@ -8427,40 +8482,56 @@
       "viena1968": false
     },
     "requisito": "recomendado",
-    "resumen": "En Paraguay se acepta la licencia nacional extranjera para turistas, pero el Permiso Internacional de Conducir (PIC) es recomendado por fuentes oficiales para evitar inconvenientes en controles. El país es parte de la Convención de Ginebra de 1949.",
+    "resumen": "La Ley Nacional de Tránsito y Seguridad Vial (Ley 5016/2014) permite a los turistas conducir con la licencia nacional de su país de origen por un plazo de hasta tres meses desde el ingreso. El Permiso Internacional de Conducir no es obligatorio por ley para estancias cortas, pero se recomienda portarlo para evitar demoras o discrepancias en controles policiales y agencias de alquiler. Paraguay reconoce el formato de Ginebra 1949.",
     "detalles": [
-      "Paraguay forma parte de la Convención de Ginebra de 1949 sobre circulación vial.",
-      "Se acepta el modelo de Permiso Internacional de Conducir de 1949.",
-      "Para ciudadanos de países con convenios bilaterales (como España), se aconseja viajar con el permiso internacional además de la licencia nacional.",
-      "Las licencias emitidas en el extranjero son válidas para estancias temporales o de turismo.",
-      "Es recomendable verificar los requisitos particulares con las empresas de alquiler de autos antes de viajar."
+      "De acuerdo con el artículo 27 de la Ley Nacional de Tránsito (Ley 5016/2014), la licencia extranjera vigente es válida para conducir en Paraguay por un máximo de tres meses contados desde el ingreso al país.",
+      "No es legalmente obligatorio portar el PIC durante los primeros tres meses, alcanzando con presentar la licencia nacional de origen y el pasaporte o documento de ingreso.",
+      "Se aconseja portar el PIC como traducción oficial complementaria para prevenir problemas de interpretación en retenes policiales o ante exigencias de aseguradoras y empresas de alquiler.",
+      "Paraguay es parte de la Convención de Ginebra de 1949 (y de la Convención Interamericana de 1943), por lo que el modelo de PIC formalmente reconocido es el de 1949; el país no es signatario de la Convención de Viena de 1968.",
+      "Quienes permanezcan más de tres meses o establezcan residencia deben gestionar una licencia paraguaya ante la municipalidad respectiva."
     ],
     "convencionAceptada": "1949",
-    "estadiaMaxima": null,
+    "estadiaMaxima": "3 meses",
     "autoridadTransito": {
-      "nombre": "sin-verificar",
-      "url": "https://es.wikipedia.org/wiki/Paraguay"
+      "nombre": "Agencia Nacional de Tránsito y Seguridad Vial (ANTSV)",
+      "url": null
     },
     "emisorPIC": {
-      "nombre": "sin-verificar",
-      "url": "https://es.wikipedia.org/wiki/Paraguay"
+      "nombre": "Touring y Automóvil Club Paraguayo (TACPy)",
+      "url": "https://www.tacpy.com.py/servicios/pic",
+      "telefono": "+595 21 2170109"
     },
     "fuentes": [
       {
-        "titulo": "DGT - Conducir en el extranjero, permiso internacional",
-        "url": "https://www.dgt.es/nuestros-servicios/permisos-de-conducir/validez-de-tu-permiso-permiso-internacional",
-        "consultado": "2026-10-21"
+        "titulo": "Touring y Automóvil Club Paraguayo — Permiso Internacional de Conducir",
+        "url": "https://www.tacpy.com.py/servicios/pic",
+        "consultado": "2026-12-21"
       },
       {
-        "titulo": "Asociación Nacional Automovilística ANA AC - Permiso Internacional Para Conducir en el Extranjero",
-        "url": "https://anaautomovilclubblog.wordpress.com/tag/permiso-internacional-para-conducir-en-el-extranjero",
-        "consultado": "2026-10-21"
+        "titulo": "Paraguay Sovereign — Driving in Paraguay 2026: License, Exchange & Car Rules",
+        "url": "https://paraguaysovereign.com/living/driving-license",
+        "consultado": "2026-12-21"
+      },
+      {
+        "titulo": "FastIDP — Do You Need an International Driving Permit in Paraguay?",
+        "url": "https://www.fastidp.com/country/paraguay",
+        "consultado": "2026-12-21"
+      },
+      {
+        "titulo": "International Driving Permit — Paraguay (IDP) Requirements",
+        "url": "https://internationaldrivingpermit.org/country/paraguay",
+        "consultado": "2026-12-21"
       }
     ],
-    "actualizado": "2026-10-21",
-    "ultimaRevision": "2026-10-21",
+    "actualizado": "2026-12-21",
+    "ultimaRevision": "2026-12-21",
     "verificado": true,
     "historial": [
+      {
+        "fecha": "2026-12-21",
+        "requisito": "recomendado",
+        "origen": "gemini-3.8-flash + Tavily"
+      },
       {
         "fecha": "2026-10-21",
         "requisito": "recomendado",
@@ -8482,13 +8553,13 @@
       "viena1968": true
     },
     "requisito": "recomendado",
-    "resumen": "Perú no exige por ley el Permiso Internacional de Conducir (PIC) para estancias turísticas cortas, ya que se permite manejar con la licencia nacional vigente, pero se recomienda llevarlo para facilitar controles policiales y trámites con rentadoras o aseguradoras.",
+    "resumen": "Perú no exige por ley el Permiso Internacional de Conducir (PIC) para turistas que conducen con licencia extranjera, ya que se permite manejar con la licencia nacional vigente. Sin embargo, se recomienda llevarlo para facilitar los controles policiales, evitar barreras idiomáticas y cumplir con los requisitos habituales de las empresas de alquiler de vehículos.",
     "detalles": [
-      "Los turistas extranjeros pueden conducir en Perú con su licencia nacional vigente durante los primeros 183 días (o seis meses según normativas del MTC).",
-      "El Permiso Internacional de Conducir (PIC) actúa como un documento complementario y de traducción oficial.",
-      "Las empresas de alquiler de vehículos y las autoridades de tránsito pueden solicitar el PIC para agilizar la comunicación ante barreras idiomáticas.",
-      "Perú reconoce tanto la Convención de Ginebra de 1949 como la Convención de Viena de 1968.",
-      "El Touring y Automóvil Club del Perú (TACP) es la única institución autorizada para emitir el PIC en territorio peruano para residentes locales."
+      "Los turistas extranjeros pueden conducir en Perú con su licencia nacional vigente durante un plazo máximo de hasta 183 días o seis meses.",
+      "Perú es parte tanto de la Convención de Ginebra de 1949 como de la Convención de Viena de 1968 sobre circulación vial.",
+      "El Permiso Internacional de Conducir actúa como un documento complementario y de traducción oficial de la licencia nacional.",
+      "Las empresas de alquiler de autos y las autoridades de tránsito pueden solicitar el PIC ante posibles barreras idiomáticas o para agilizar controles.",
+      "El Touring y Automóvil Club del Perú (TACP) es la única entidad autorizada para emitir el PIC en territorio peruano para los residentes locales."
     ],
     "convencionAceptada": "ambas",
     "estadiaMaxima": "183 días",
@@ -8498,29 +8569,60 @@
     },
     "emisorPIC": {
       "nombre": "Touring y Automóvil Club del Perú (TACP)",
-      "url": "https://permiso-internacional.touring.pe"
+      "url": "https://permiso-internacional.touring.pe",
+      "telefono": "+51 01 611-9999"
     },
     "fuentes": [
       {
-        "titulo": "Remitly — Can Foreigners Drive in Peru?",
-        "url": "https://www.remitly.com/blog/travel/can-foreigners-drive-in-peru",
-        "consultado": "2026-10-21"
+        "titulo": "Perou Decouverte — Driving in Peru: Complete Guide, Car Rental and Road Safety",
+        "url": "https://www.peroudecouverte.com/driving-in-peru-practical-guide-en.html",
+        "consultado": "2026-12-21"
       },
       {
-        "titulo": "International Driving Permit — Peru International Driving Permit Information",
-        "url": "https://internationaldrivingpermit.org/country/peru",
-        "consultado": "2026-10-21"
+        "titulo": "TyreMap — Driving in Peru 2026: Right Side, 35 km/h in Towns, PEN 880",
+        "url": "https://tyremap.com/driving/peru",
+        "consultado": "2026-12-21"
+      },
+      {
+        "titulo": "LimaEasy — Driver’s License in Peru",
+        "url": "https://www.limaeasy.com/peru-guide/legal-stuff/driver-s-license-in-peru?page_comment=2&amp%3Biccaldate=2025-03-1",
+        "consultado": "2026-12-21"
+      },
+      {
+        "titulo": "Expat Focus — Peru - Driving Licenses",
+        "url": "https://www.expatfocus.com/peru/guide/peru-driving-licenses",
+        "consultado": "2026-12-21"
+      },
+      {
+        "titulo": "Expat.com — Driving in Peru",
+        "url": "https://www.expat.com/en/guide/south-america/peru/13342-driving-in-peru.html",
+        "consultado": "2026-12-21"
       },
       {
         "titulo": "Touring Perú — Permiso Internacional de Conducir",
         "url": "https://permiso-internacional.touring.pe",
-        "consultado": "2026-10-21"
+        "consultado": "2026-12-21"
+      },
+      {
+        "titulo": "La República — ¿Sabías que puedes tramitar tu licencia internacional en Perú? Descubre en qué países funciona",
+        "url": "https://larepublica.pe/sociedad/2024/11/19/sabias-que-puedes-tramitar-tu-licencia-internacional-en-peru-descubre-en-que-paises-funciona-atmp-669598",
+        "consultado": "2026-12-21"
+      },
+      {
+        "titulo": "Ministerio de Transportes y Comunicaciones (MTC) — MTC: Todo lo que un extranjero debe saber para obtener una licencia de conducir peruana",
+        "url": "https://www.gob.pe/institucion/mtc/noticias/1356271-mtc-todo-lo-que-un-extranjero-debe-saber-para-obtener-una-licencia-de-conducir-peruana",
+        "consultado": "2026-12-21"
       }
     ],
-    "actualizado": "2026-10-21",
-    "ultimaRevision": "2026-10-21",
+    "actualizado": "2026-12-21",
+    "ultimaRevision": "2026-12-21",
     "verificado": true,
     "historial": [
+      {
+        "fecha": "2026-12-21",
+        "requisito": "recomendado",
+        "origen": "gemini-3.5-flash-lite + Tavily"
+      },
       {
         "fecha": "2026-10-21",
         "requisito": "recomendado",
@@ -8599,19 +8701,19 @@
       "viena1968": true
     },
     "requisito": "recomendado",
-    "resumen": "Portugal no exige legalmente el Permiso Internacional de Conducir (PIC) a los turistas que manejan con licencia extranjera (incluidas las de países de la UE y de América Latina), ya que se permite conducir con la licencia nacional vigente. Sin embargo, las agencias de alquiler de vehículos o las autoridades locales en controles de carretera o accidentes suelen recomendarlo o solicitarlo para facilitar la traducción y evitar barreras idiomáticas.",
+    "resumen": "Portugal no exige legalmente el Permiso Internacional de Conducir (PIC) a los turistas que conducen con una licencia extranjera válida durante estancias cortas, siempre que esté en un idioma aceptado o alfabeto latino. Sin embargo, se recomienda llevarlo o se exige frecuentemente en empresas de alquiler de vehículos y controles para evitar barreras idiomáticas.",
     "detalles": [
-      "Los turistas extranjeros pueden conducir temporalmente con su licencia nacional vigente durante los primeros 185 días de estancia.",
+      "Los turistas no residentes pueden conducir temporalmente con su licencia nacional vigente durante un plazo máximo de 185 días desde su entrada.",
       "El país es firmante de las Convenciones de Ginebra de 1949 y de Viena de 1968, por lo que reconoce ambos modelos de PIC.",
-      "Aunque no es estrictamente obligatorio por ley general para todos los turistas, algunas empresas de alquiler de autos pueden requerirlo en sus términos y condiciones si la licencia no está en alfabeto latino.",
-      "El PIC nunca reemplaza a la licencia nacional, por lo que ambos documentos deben presentarse de manera conjunta.",
-      "Las licencias emitidas por países de la Unión Europea y el Espacio Económico Europeo son plenamente válidas sin necesidad de permisos adicionales."
+      "Las licencias emitidas por países de la Unión Europea y el Espacio Económico Europeo son plenamente válidas sin necesidad de permisos adicionales.",
+      "El PIC nunca sustituye a la licencia nacional, por lo que ambos documentos deben presentarse de manera conjunta ante las autoridades o rentadoras.",
+      "Las agencias de alquiler de autos en aeropuertos y destinos turísticos suelen solicitar el PIC si la licencia extranjera no está en portugués, español, inglés o francés."
     ],
     "convencionAceptada": "ambas",
     "estadiaMaxima": "185 días",
     "autoridadTransito": {
       "nombre": "Instituto da Mobilidade e dos Transportes (IMT)",
-      "url": "https://www.imt-ip.pt"
+      "url": null
     },
     "emisorPIC": {
       "nombre": "Automóvel Club de Portugal (ACP)",
@@ -8619,25 +8721,40 @@
     },
     "fuentes": [
       {
-        "titulo": "Auto Europe — Do I Need an International Driving Permit in Portugal?",
-        "url": "https://www.autoeurope.com/travel-tips/international-driving-permit-faq/international-driving-permit-portugal",
-        "consultado": "2026-10-21"
+        "titulo": "Official Driving Permit — Permiso Internacional de Conducir para Portugal",
+        "url": "https://officialdrivingpermit.com/es/permiso-internacional/portugal",
+        "consultado": "2026-12-21"
       },
       {
-        "titulo": "IMT — Licença Internacional de Condução",
-        "url": "https://www.imt-ip.pt/condutores/informacoes-gerais/quero-ser-condutor/licenca-internacional-de-conducao",
-        "consultado": "2026-10-21"
+        "titulo": "Driving International Association — Driving in Portugal: International Driving Permit Requirements",
+        "url": "https://www.drivinginternationalassociation.com/idp-portugal-complete-guide",
+        "consultado": "2026-12-21"
       },
       {
-        "titulo": "International Driving Permit — Portugal",
-        "url": "https://internationaldrivingpermit.org/country/portugal",
-        "consultado": "2026-10-21"
+        "titulo": "The Traveler — Driving in Portugal: Road Rules and Travel Tips",
+        "url": "https://thetraveler.org/driving-in-portugal-road-rules-and-travel-tips",
+        "consultado": "2026-12-21"
+      },
+      {
+        "titulo": "Portugal.com — Guide to Driving in Portugal",
+        "url": "https://www.portugal.com/lifestyle/guide-to-driving-in-portugal",
+        "consultado": "2026-12-21"
+      },
+      {
+        "titulo": "Guerin — Do you need an International Driving Permit in Portugal?",
+        "url": "https://www.guerin.pt/en/blog/rental-guide/international-driving-permit",
+        "consultado": "2026-12-21"
       }
     ],
-    "actualizado": "2026-10-21",
-    "ultimaRevision": "2026-10-21",
+    "actualizado": "2026-12-21",
+    "ultimaRevision": "2026-12-21",
     "verificado": true,
     "historial": [
+      {
+        "fecha": "2026-12-21",
+        "requisito": "recomendado",
+        "origen": "gemini-3.5-flash-lite + Tavily"
+      },
       {
         "fecha": "2026-10-21",
         "requisito": "recomendado",
@@ -11204,57 +11321,69 @@
       "viena1968": true
     },
     "requisito": "depende",
-    "resumen": "Uruguay es parte de la Convención de Viena de 1968. Con una licencia de un país del Mercosur alcanza la licencia nacional; para licencias de otros países, Uruguay reconoce el Permiso Internacional modelo 1968 presentado junto con la licencia nacional.",
+    "resumen": "El requisito varía según el país de origen del conductor. Los turistas con licencia de miembros del Mercosur o de naciones parte de la Convención de Viena pueden manejar con su licencia nacional durante su estancia legal. Para licencias de otros países o redactadas en alfabetos no latinos, se solicita o aconseja acompañarla con un Permiso Internacional de Conducir.",
     "detalles": [
-      "Para quienes llegan desde un país del Mercosur rige plenamente la licencia de su país, sin obligación de revalidarla, según el criterio del Congreso de Intendentes.",
-      "Para residentes en Uruguay, el permiso lo expide el Automóvil Club del Uruguay (ACU), que invoca el Decreto Presidencial Nº 2 del 23 de mayo de 1930.",
-      "El trámite en el ACU es presencial porque el solicitante debe firmar el documento al momento de la expedición. Se presenta la licencia y la cédula vigentes y una foto carné.",
-      "El permiso emitido en Uruguay vale como máximo un año, o hasta el vencimiento de la licencia nacional si es anterior.",
-      "Las licencias de conducir uruguayas (Permiso Único Nacional de Conducir) las otorgan las intendencias departamentales a través del sistema SUCIVE."
+      "Los turistas procedentes de países del Mercosur pueden conducir con la licencia original de su país sin necesidad de homologación ni permiso internacional.",
+      "Uruguay ratificó la Convención sobre la Circulación Vial de Viena de 1968 y el convenio interamericano de 1943, pero no forma parte de la Convención de Ginebra de 1949.",
+      "Para licencias emitidas fuera del Mercosur o en idiomas ajenos al español, las autoridades y agencias de alquiler de autos solicitan o recomiendan presentar el Permiso Internacional modelo 1968.",
+      "El plazo para conducir con licencia de origen rige durante la estancia autorizada como turista (generalmente hasta 90 días); al radicarse en el país se debe tramitar la reválida ante la intendencia departamental.",
+      "Para residentes uruguayos que viajan al exterior, el Automóvil Club del Uruguay (ACU) expide el permiso internacional con una vigencia de hasta un año."
     ],
     "convencionAceptada": "1968",
-    "estadiaMaxima": null,
+    "estadiaMaxima": "90 días (o el plazo de estancia turística otorgado por migración)",
     "autoridadTransito": {
-      "nombre": "Unidad Nacional de Seguridad Vial (UNASEV)",
-      "url": "https://www.gub.uy/unidad-nacional-seguridad-vial/"
+      "nombre": "Gobiernos Departamentales de Uruguay (Intendencias / Direcciones de Tránsito)",
+      "url": "https://licencia.uy/en/licencia-extranjera"
     },
     "emisorPIC": {
       "nombre": "Automóvil Club del Uruguay (ACU)",
-      "url": "https://acu.com.uy/agencia-de-viajes/",
+      "url": "https://acu.com.uy?p=240",
       "telefono": "1707 int. 837"
     },
     "fuentes": [
       {
         "titulo": "Automóvil Club del Uruguay — Permiso Internacional de Conducir",
-        "url": "https://acu.com.uy/agencia-de-viajes/",
-        "consultado": "2026-10-21"
+        "url": "https://acu.com.uy?p=240",
+        "consultado": "2026-12-21"
       },
       {
-        "titulo": "Intendencia de Montevideo — Circular 61/20 sobre licencias extranjeras y PUNC",
-        "url": "https://montevideo.gub.uy/sites/default/files/biblioteca/circular61-20-puncextranjeros-criterios14.09.20.pdf",
-        "consultado": "2026-10-21"
+        "titulo": "International Driving Permit — Uruguay",
+        "url": "https://internationaldrivingpermit.org/country/uruguay",
+        "consultado": "2026-12-21"
       },
       {
-        "titulo": "Congreso de Intendentes — Protocolo del Permiso Único Nacional de Conducir",
-        "url": "https://www.gub.uy/congreso-intendentes/sites/congreso-intendentes/files/documentos/publicaciones/PROTOCOLO%20punc%202022.pdf",
-        "consultado": "2026-10-21"
+        "titulo": "Licencia.uy — Driving in Uruguay with a foreign license or IDP",
+        "url": "https://licencia.uy/en/licencia-extranjera",
+        "consultado": "2026-12-21"
       },
       {
-        "titulo": "Colección de Tratados de la ONU — Estado de la Convención sobre la Circulación Vial (Viena, 1968)",
-        "url": "https://treaties.un.org/Pages/ViewDetailsIII.aspx?src=TREATY&mtdsg_no=XI-B-19&chapter=11&Temp=mtdsg3&clang=_en",
-        "consultado": "2026-10-21"
+        "titulo": "Global NCO — Driving licence in Uruguay: foreign licences, conversion, rules",
+        "url": "https://globalnco.com/en/insights/driving-licence-in-uruguay",
+        "consultado": "2026-12-21"
+      },
+      {
+        "titulo": "My Latin Life — Uruguay Driver's License for Foreigners",
+        "url": "https://mylatinlife.com/uruguay-drivers-license",
+        "consultado": "2026-12-21"
       }
     ],
-    "actualizado": "2026-10-21",
-    "ultimaRevision": "2026-10-21",
+    "actualizado": "2026-12-21",
+    "ultimaRevision": "2026-12-21",
     "verificado": true,
     "historial": [
+      {
+        "fecha": "2026-12-21",
+        "requisito": "depende",
+        "origen": "gemini-3.8-flash + Tavily"
+      },
       {
         "fecha": "2026-10-21",
         "requisito": "depende",
         "origen": "revisión manual"
       }
-    ]
+    ],
+    "ultimoError": null,
+    "fallos": 0
   },
   {
     "iso2": "UZ",

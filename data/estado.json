@@ -1,37 +1,43 @@
 {
-  "ultimaEjecucion": "2026-12-15T07:46:53.777Z",
-  "modelo": "gemini-3.6-flash + Tavily",
+  "ultimaEjecucion": "2026-12-21T19:51:47.216Z",
+  "modelo": "gemini-3.5-flash-lite + Tavily",
   "paisesActualizados": [
-    "TO",
-    "TM",
-    "TV",
-    "UG",
-    "UZ",
-    "VU",
-    "YE",
-    "DJ",
-    "BR",
-    "AR"
+    "UY",
+    "CL",
+    "ES",
+    "US",
+    "IT",
+    "FR",
+    "MX",
+    "PY",
+    "PE",
+    "PT"
   ],
   "errores": [],
-  "post": "great-ocean-road-en-auto-melbourne-warrnambool",
+  "post": "isla-sur-de-nueva-zelanda-en-auto-de-christchurch-a-queenstown",
   "cortado": false,
   "semana": {
-    "id": "2026-W51",
+    "id": "2026-W52",
     "paises": [
-      "TO",
-      "TM",
-      "TV",
-      "UG",
-      "UZ",
-      "VU",
-      "YE",
-      "DJ",
-      "BR",
-      "AR"
+      "UY",
+      "CL",
+      "ES",
+      "US",
+      "IT",
+      "FR",
+      "MX",
+      "PY",
+      "PE",
+      "PT"
     ]
   },
   "ejecuciones": [
+    {
+      "fecha": "2026-12-21T19:51:47.216Z",
+      "paises": 10,
+      "errores": 0,
+      "post": "isla-sur-de-nueva-zelanda-en-auto-de-christchurch-a-queenstown"
+    },
     {
       "fecha": "2026-12-15T07:46:53.777Z",
       "paises": 10,
